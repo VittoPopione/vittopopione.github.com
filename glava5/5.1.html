@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>5.1. Текстовая информация и компьютер — Современные информационные технологии</title>
+<link href="../css/style.css" rel="stylesheet"/>
+<meta content="light dark" name="color-scheme"/><script src="../js/theme.js"></script><noscript><style>.sidebar{display:block !important}.menu-btn{display:none !important}</style></noscript></head>
+<body><a class="skip-link" href="#main">Перейти к содержанию</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="../index.html">
+<span class="emblem-card"><img alt="Герб УГГУ" class="emblem" src="../images/emblem.jpg"/></span>
+<span class="brand-text">Уральский государственный горный университет</span>
+</a>
+<div class="header-actions">
+<button aria-pressed="false" class="theme-btn" id="theme-toggle" title="Переключить светлую и тёмную тему" type="button"><span class="theme-label">Тёмная тема</span></button>
+<button aria-controls="toc" aria-expanded="false" class="menu-btn" id="menu-toggle" type="button">Оглавление</button>
+</div>
+</div>
+</header>
+<div class="page-layout">
+<main class="content" id="main" tabindex="-1">
+<div aria-label="Переход между разделами" class="pagenav-top"><a class="pn pn-prev" href="../glava4/4.12.html"><span aria-hidden="true">←</span> Назад: 4.12</a><a class="pn pn-home" href="../index.html">На главную</a><a class="pn pn-next" href="5.2.html">Далее: 5.2 <span class="pn-title">Обработка текстовой информации</span> <span aria-hidden="true">→</span></a></div><h1 class="page-title">5.1. Текстовая информация и компьютер</h1>
+<p class="chapter-breadcrumb">Глава 5. Технология обработки текстовой информации</p>
+<div class="doc-content"><h2 class="inner-heading" id="представление-текста">Представление текста </h2><blockquote>
+<p>Человек получает информацию из окружающего мира. Полученную информацию он старается сохранить. Для этого информация должна быть представлена каким-либо способом. Со времен изобретения письменности самым распространенным способом представления информации является <strong>алфавитно-цифровая</strong>, или <strong>текстовая,</strong> форма. Это означает, что информация представляется в виде текста, записанного на каком-либо языке: русском, белорусском, английском и др. Множество символов, используемых для записи текста на каком-либо языке, называют <strong>алфавитом</strong>.</p>
+<p>Для сохранения информации необходим носитель. Самым распространенным твердым носителем для хранения текстовой информации пока еще является бумага. Однако, имея компьютер, можно создавать тексты, не тратя на это бумагу. Носителем текста при этом становится память компьютера. Для длительного хранения используется внешняя память компьютера – магнитные или оптические диски, флэш-память. Хранится текст на носителе в виде файла.</p>
+<p>Хранение текста в безбумажном варианте дает ряд преимуществ, таких как:</p>
+</blockquote><ul>
+<li><p>Компактность: на одной дискете может разместиться текст довольно толстой книги (500–700 стр.), а на одном компакт-диске может поместиться 500 таких книг.</p></li>
+<li><p>Многократность использования носителя: ставший ненужным текст можно просто удалить с диска и на его место записать другой.</p></li>
+<li><p>Скорость распространения информации: текст, хранящийся в файле, можно быстро скопировать на другой носитель или переслать по электронной почте.</p></li>
+<li><p>Возможность редактирования: текст может быть изменен и сохранен заново. При этом носитель не изменится, в отличие от бумаги, которая может испортиться при исправлении текста на ней. Конечно, диск тоже может быть поврежден, однако эти повреждения происходят гораздо реже и не связаны с процессом редактирования текста.</p></li>
+</ul><blockquote>
+<p>Однако есть и недостаток в таком хранении текста. Его невозможно прочитать с компьютерного носителя без использования компьютера. Только на экране монитора человек может увидеть знакомые ему символы алфавита. В памяти компьютера информация хранится и обрабатывается в закодированном виде.</p>
+</blockquote><h2 class="inner-heading" id="кодирование-текстовой-информации">Кодирование текстовой информации </h2><blockquote>
+<p>Текстовая информация состоит из символов: букв, цифр, знаков препинания, знаков арифметических действий, скобок, кавычек и других символов. Множество этих символов образуют компьютерный алфавит.</p>
+<p>Как вам уже известно, компьютер может обрабатывать информацию только в числовой форме, которая представлена в виде двоичного кода.</p>
+<p>Поэтому для кодирования текста каждому символу компьютерного алфавита ставят в соответствие какой-то двоичный код. Совокупность всех символов компьютерного алфавита и соответствующих им двоичных кодов обычно записывают в виде таблицы, которую называют <strong>кодовой таблицей символов</strong> или <strong>таблицей кодировки</strong>. В кодовых таблицах часто для удобства пользователя вместо двоичного кода записывается его десятичный аналог (рис. 5.1). Иногда используется и шестнадцатеричный код символа. Для получения двоичного кода (из десятичного или шестнадцатеричного представления) нужно осуществить перевод десятичного числа в двоичную систему счисления, для получения шестнадцатеричного кода – в шестнадцатеричную систему счисления.</p>
+<p><strong>Кодовая таблица символов стандарта ASCII</strong></p>
+</blockquote><div class="table-wrap"><table class="doc-table" style="width:100%;">
+<colgroup>
+<col style="width: 4%"/>
+<col style="width: 6%"/>
+<col style="width: 4%"/>
+<col style="width: 6%"/>
+<col style="width: 4%"/>
+<col style="width: 6%"/>
+<col style="width: 5%"/>
+<col style="width: 6%"/>
+<col style="width: 5%"/>
+<col style="width: 6%"/>
+<col style="width: 5%"/>
+<col style="width: 6%"/>
+<col style="width: 5%"/>
+<col style="width: 6%"/>
+<col style="width: 5%"/>
+<col style="width: 7%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><blockquote>
+<p>№</p>
+</blockquote></th>
+<th>Символ</th>
+<th><blockquote>
+<p>№</p>
+</blockquote></th>
+<th>Символ</th>
+<th><blockquote>
+<p>№</p>
+</blockquote></th>
+<th>Символ</th>
+<th><blockquote>
+<p>№</p>
+</blockquote></th>
+<th>Символ</th>
+<th><blockquote>
+<p>№</p>
+</blockquote></th>
+<th>Символ</th>
+<th><blockquote>
+<p>№</p>
+</blockquote></th>
+<th>Символ</th>
+<th><blockquote>
+<p>№</p>
+</blockquote></th>
+<th>Символ</th>
+<th><blockquote>
+<p>№</p>
+</blockquote></th>
+<th>Символ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td></td>
+<td><blockquote>
+<p>32</p>
+</blockquote></td>
+<td></td>
+<td><blockquote>
+<p>64</p>
+</blockquote></td>
+<td>@</td>
+<td><blockquote>
+<p>96</p>
+</blockquote></td>
+<td>`</td>
+<td><blockquote>
+<p>128</p>
+</blockquote></td>
+<td>А</td>
+<td><blockquote>
+<p>160</p>
+</blockquote></td>
+<td>а</td>
+<td><blockquote>
+<p>192</p>
+</blockquote></td>
+<td>└</td>
+<td><blockquote>
+<p>224</p>
+</blockquote></td>
+<td>р</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td></td>
+<td><blockquote>
+<p>33</p>
+</blockquote></td>
+<td>!</td>
+<td><blockquote>
+<p>65</p>
+</blockquote></td>
+<td>A</td>
+<td><blockquote>
+<p>97</p>
+</blockquote></td>
+<td>a</td>
+<td><blockquote>
+<p>129</p>
+</blockquote></td>
+<td>Б</td>
+<td><blockquote>
+<p>161</p>
+</blockquote></td>
+<td>б</td>
+<td><blockquote>
+<p>193</p>
+</blockquote></td>
+<td>┴</td>
+<td><blockquote>
+<p>225</p>
+</blockquote></td>
+<td>с</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>2</p>
+</blockquote></td>
+<td></td>
+<td><blockquote>
+<p>34</p>
+</blockquote></td>
+<td>"</td>
+<td><blockquote>
+<p>66</p>
+</blockquote></td>
+<td>B</td>
+<td><blockquote>
+<p>98</p>
+</blockquote></td>
+<td>b</td>
+<td><blockquote>
+<p>130</p>
+</blockquote></td>
+<td>В</td>
+<td><blockquote>
+<p>162</p>
+</blockquote></td>
+<td>в</td>
+<td><blockquote>
+<p>194</p>
+</blockquote></td>
+<td>┬</td>
+<td><blockquote>
+<p>226</p>
+</blockquote></td>
+<td>т</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>3</p>
+</blockquote></td>
+<td>♥</td>
+<td><blockquote>
+<p>35</p>
+</blockquote></td>
+<td>#</td>
+<td><blockquote>
+<p>67</p>
+</blockquote></td>
+<td>C</td>
+<td><blockquote>
+<p>99</p>
+</blockquote></td>
+<td>c</td>
+<td><blockquote>
+<p>131</p>
+</blockquote></td>
+<td>Г</td>
+<td><blockquote>
+<p>163</p>
+</blockquote></td>
+<td>г</td>
+<td><blockquote>
+<p>195</p>
+</blockquote></td>
+<td>├</td>
+<td><blockquote>
+<p>227</p>
+</blockquote></td>
+<td>у</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>4</p>
+</blockquote></td>
+<td>♦</td>
+<td><blockquote>
+<p>36</p>
+</blockquote></td>
+<td>$</td>
+<td><blockquote>
+<p>68</p>
+</blockquote></td>
+<td>D</td>
+<td><blockquote>
+<p>100</p>
+</blockquote></td>
+<td>d</td>
+<td><blockquote>
+<p>132</p>
+</blockquote></td>
+<td>Д</td>
+<td><blockquote>
+<p>164</p>
+</blockquote></td>
+<td>д</td>
+<td><blockquote>
+<p>196</p>
+</blockquote></td>
+<td>─</td>
+<td><blockquote>
+<p>228</p>
+</blockquote></td>
+<td>ф</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>5</p>
+</blockquote></td>
+<td>♣</td>
+<td><blockquote>
+<p>37</p>
+</blockquote></td>
+<td>%</td>
+<td><blockquote>
+<p>69</p>
+</blockquote></td>
+<td>E</td>
+<td><blockquote>
+<p>101</p>
+</blockquote></td>
+<td>e</td>
+<td><blockquote>
+<p>133</p>
+</blockquote></td>
+<td>Е</td>
+<td><blockquote>
+<p>165</p>
+</blockquote></td>
+<td>е</td>
+<td><blockquote>
+<p>197</p>
+</blockquote></td>
+<td>┼</td>
+<td><blockquote>
+<p>229</p>
+</blockquote></td>
+<td>х</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>6</p>
+</blockquote></td>
+<td>♠</td>
+<td><blockquote>
+<p>38</p>
+</blockquote></td>
+<td>&amp;</td>
+<td><blockquote>
+<p>70</p>
+</blockquote></td>
+<td>F</td>
+<td><blockquote>
+<p>102</p>
+</blockquote></td>
+<td>f</td>
+<td><blockquote>
+<p>134</p>
+</blockquote></td>
+<td>Ж</td>
+<td><blockquote>
+<p>166</p>
+</blockquote></td>
+<td>ж</td>
+<td><blockquote>
+<p>198</p>
+</blockquote></td>
+<td>╞</td>
+<td><blockquote>
+<p>230</p>
+</blockquote></td>
+<td>ц</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>7</p>
+</blockquote></td>
+<td>•</td>
+<td><blockquote>
+<p>39</p>
+</blockquote></td>
+<td>'</td>
+<td><blockquote>
+<p>71</p>
+</blockquote></td>
+<td>G</td>
+<td><blockquote>
+<p>103</p>
+</blockquote></td>
+<td>g</td>
+<td><blockquote>
+<p>135</p>
+</blockquote></td>
+<td>З</td>
+<td><blockquote>
+<p>167</p>
+</blockquote></td>
+<td>з</td>
+<td><blockquote>
+<p>199</p>
+</blockquote></td>
+<td>╟</td>
+<td><blockquote>
+<p>231</p>
+</blockquote></td>
+<td>ч</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>8</p>
+</blockquote></td>
+<td></td>
+<td><blockquote>
+<p>40</p>
+</blockquote></td>
+<td>(</td>
+<td><blockquote>
+<p>72</p>
+</blockquote></td>
+<td>H</td>
+<td><blockquote>
+<p>104</p>
+</blockquote></td>
+<td>h</td>
+<td><blockquote>
+<p>135</p>
+</blockquote></td>
+<td>И</td>
+<td><blockquote>
+<p>168</p>
+</blockquote></td>
+<td>и</td>
+<td><blockquote>
+<p>200</p>
+</blockquote></td>
+<td>╚</td>
+<td><blockquote>
+<p>232</p>
+</blockquote></td>
+<td>ш</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>9</p>
+</blockquote></td>
+<td></td>
+<td><blockquote>
+<p>41</p>
+</blockquote></td>
+<td>)</td>
+<td><blockquote>
+<p>73</p>
+</blockquote></td>
+<td>I</td>
+<td><blockquote>
+<p>105</p>
+</blockquote></td>
+<td>i</td>
+<td><blockquote>
+<p>137</p>
+</blockquote></td>
+<td>Й</td>
+<td><blockquote>
+<p>169</p>
+</blockquote></td>
+<td>й</td>
+<td><blockquote>
+<p>201</p>
+</blockquote></td>
+<td>╔</td>
+<td><blockquote>
+<p>233</p>
+</blockquote></td>
+<td>щ</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>10</p>
+</blockquote></td>
+<td></td>
+<td><blockquote>
+<p>42</p>
+</blockquote></td>
+<td>*</td>
+<td><blockquote>
+<p>74</p>
+</blockquote></td>
+<td>J</td>
+<td><blockquote>
+<p>106</p>
+</blockquote></td>
+<td>j</td>
+<td><blockquote>
+<p>138</p>
+</blockquote></td>
+<td>К</td>
+<td><blockquote>
+<p>170</p>
+</blockquote></td>
+<td>к</td>
+<td><blockquote>
+<p>202</p>
+</blockquote></td>
+<td>╩</td>
+<td><blockquote>
+<p>234</p>
+</blockquote></td>
+<td>ъ</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>11</p>
+</blockquote></td>
+<td>♂</td>
+<td><blockquote>
+<p>43</p>
+</blockquote></td>
+<td>+</td>
+<td><blockquote>
+<p>75</p>
+</blockquote></td>
+<td>K</td>
+<td><blockquote>
+<p>107</p>
+</blockquote></td>
+<td>k</td>
+<td><blockquote>
+<p>139</p>
+</blockquote></td>
+<td>Л</td>
+<td><blockquote>
+<p>171</p>
+</blockquote></td>
+<td>л</td>
+<td><blockquote>
+<p>203</p>
+</blockquote></td>
+<td>╦</td>
+<td><blockquote>
+<p>235</p>
+</blockquote></td>
+<td>ы</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>12</p>
+</blockquote></td>
+<td>♀</td>
+<td><blockquote>
+<p>44</p>
+</blockquote></td>
+<td>,</td>
+<td><blockquote>
+<p>76</p>
+</blockquote></td>
+<td>L</td>
+<td><blockquote>
+<p>108</p>
+</blockquote></td>
+<td>l</td>
+<td><blockquote>
+<p>140</p>
+</blockquote></td>
+<td>М</td>
+<td><blockquote>
+<p>172</p>
+</blockquote></td>
+<td>м</td>
+<td><blockquote>
+<p>204</p>
+</blockquote></td>
+<td>╠</td>
+<td><blockquote>
+<p>236</p>
+</blockquote></td>
+<td>ь</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>13</p>
+</blockquote></td>
+<td></td>
+<td><blockquote>
+<p>45</p>
+</blockquote></td>
+<td>-</td>
+<td><blockquote>
+<p>77</p>
+</blockquote></td>
+<td>M</td>
+<td><blockquote>
+<p>109</p>
+</blockquote></td>
+<td>m</td>
+<td><blockquote>
+<p>141</p>
+</blockquote></td>
+<td>Н</td>
+<td><blockquote>
+<p>173</p>
+</blockquote></td>
+<td>н</td>
+<td><blockquote>
+<p>205</p>
+</blockquote></td>
+<td>═</td>
+<td><blockquote>
+<p>237</p>
+</blockquote></td>
+<td>э</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>14</p>
+</blockquote></td>
+<td>♫</td>
+<td><blockquote>
+<p>46</p>
+</blockquote></td>
+<td>.</td>
+<td><blockquote>
+<p>78</p>
+</blockquote></td>
+<td>N</td>
+<td><blockquote>
+<p>110</p>
+</blockquote></td>
+<td>n</td>
+<td><blockquote>
+<p>142</p>
+</blockquote></td>
+<td>О</td>
+<td><blockquote>
+<p>174</p>
+</blockquote></td>
+<td>о</td>
+<td><blockquote>
+<p>206</p>
+</blockquote></td>
+<td>╬</td>
+<td><blockquote>
+<p>238</p>
+</blockquote></td>
+<td>ю</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>15</p>
+</blockquote></td>
+<td></td>
+<td><blockquote>
+<p>47</p>
+</blockquote></td>
+<td>/</td>
+<td><blockquote>
+<p>79</p>
+</blockquote></td>
+<td>O</td>
+<td><blockquote>
+<p>111</p>
+</blockquote></td>
+<td>o</td>
+<td><blockquote>
+<p>143</p>
+</blockquote></td>
+<td>П</td>
+<td><blockquote>
+<p>175</p>
+</blockquote></td>
+<td>п</td>
+<td><blockquote>
+<p>207</p>
+</blockquote></td>
+<td>╧</td>
+<td><blockquote>
+<p>239</p>
+</blockquote></td>
+<td>я</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>16</p>
+</blockquote></td>
+<td>►</td>
+<td><blockquote>
+<p>48</p>
+</blockquote></td>
+<td>0</td>
+<td><blockquote>
+<p>80</p>
+</blockquote></td>
+<td>P</td>
+<td><blockquote>
+<p>112</p>
+</blockquote></td>
+<td>p</td>
+<td><blockquote>
+<p>144</p>
+</blockquote></td>
+<td>Р</td>
+<td><blockquote>
+<p>176</p>
+</blockquote></td>
+<td>░</td>
+<td><blockquote>
+<p>208</p>
+</blockquote></td>
+<td>╨</td>
+<td><blockquote>
+<p>240</p>
+</blockquote></td>
+<td>Ё</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>17</p>
+</blockquote></td>
+<td>◄</td>
+<td><blockquote>
+<p>49</p>
+</blockquote></td>
+<td>1</td>
+<td><blockquote>
+<p>81</p>
+</blockquote></td>
+<td>Q</td>
+<td><blockquote>
+<p>113</p>
+</blockquote></td>
+<td>q</td>
+<td><blockquote>
+<p>145</p>
+</blockquote></td>
+<td>С</td>
+<td><blockquote>
+<p>177</p>
+</blockquote></td>
+<td>▒</td>
+<td><blockquote>
+<p>209</p>
+</blockquote></td>
+<td>╤</td>
+<td><blockquote>
+<p>241</p>
+</blockquote></td>
+<td>ё</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>18</p>
+</blockquote></td>
+<td>↕</td>
+<td><blockquote>
+<p>50</p>
+</blockquote></td>
+<td>2</td>
+<td><blockquote>
+<p>82</p>
+</blockquote></td>
+<td>R</td>
+<td><blockquote>
+<p>114</p>
+</blockquote></td>
+<td>r</td>
+<td><blockquote>
+<p>146</p>
+</blockquote></td>
+<td>Т</td>
+<td><blockquote>
+<p>178</p>
+</blockquote></td>
+<td>▓</td>
+<td><blockquote>
+<p>210</p>
+</blockquote></td>
+<td>╥</td>
+<td><blockquote>
+<p>242</p>
+</blockquote></td>
+<td>Є</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>19</p>
+</blockquote></td>
+<td>‼</td>
+<td><blockquote>
+<p>51</p>
+</blockquote></td>
+<td>3</td>
+<td><blockquote>
+<p>83</p>
+</blockquote></td>
+<td>S</td>
+<td><blockquote>
+<p>115</p>
+</blockquote></td>
+<td>s</td>
+<td><blockquote>
+<p>147</p>
+</blockquote></td>
+<td>У</td>
+<td><blockquote>
+<p>179</p>
+</blockquote></td>
+<td>│</td>
+<td><blockquote>
+<p>211</p>
+</blockquote></td>
+<td>╙</td>
+<td><blockquote>
+<p>243</p>
+</blockquote></td>
+<td>є</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>20</p>
+</blockquote></td>
+<td>¶</td>
+<td><blockquote>
+<p>52</p>
+</blockquote></td>
+<td>4</td>
+<td><blockquote>
+<p>84</p>
+</blockquote></td>
+<td>T</td>
+<td><blockquote>
+<p>116</p>
+</blockquote></td>
+<td>t</td>
+<td><blockquote>
+<p>148</p>
+</blockquote></td>
+<td>Ф</td>
+<td><blockquote>
+<p>180</p>
+</blockquote></td>
+<td>┤</td>
+<td><blockquote>
+<p>212</p>
+</blockquote></td>
+<td>╘</td>
+<td><blockquote>
+<p>244</p>
+</blockquote></td>
+<td>Ї</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>21</p>
+</blockquote></td>
+<td>§</td>
+<td><blockquote>
+<p>53</p>
+</blockquote></td>
+<td>5</td>
+<td><blockquote>
+<p>85</p>
+</blockquote></td>
+<td>U</td>
+<td><blockquote>
+<p>117</p>
+</blockquote></td>
+<td>u</td>
+<td><blockquote>
+<p>149</p>
+</blockquote></td>
+<td>Х</td>
+<td><blockquote>
+<p>181</p>
+</blockquote></td>
+<td>╡</td>
+<td><blockquote>
+<p>213</p>
+</blockquote></td>
+<td>╒</td>
+<td><blockquote>
+<p>245</p>
+</blockquote></td>
+<td>ї</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>22</p>
+</blockquote></td>
+<td>■</td>
+<td><blockquote>
+<p>54</p>
+</blockquote></td>
+<td>6</td>
+<td><blockquote>
+<p>86</p>
+</blockquote></td>
+<td>V</td>
+<td><blockquote>
+<p>118</p>
+</blockquote></td>
+<td>v</td>
+<td><blockquote>
+<p>150</p>
+</blockquote></td>
+<td>Ц</td>
+<td><blockquote>
+<p>182</p>
+</blockquote></td>
+<td>╢</td>
+<td><blockquote>
+<p>214</p>
+</blockquote></td>
+<td>╓</td>
+<td><blockquote>
+<p>246</p>
+</blockquote></td>
+<td>Ў</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>23</p>
+</blockquote></td>
+<td></td>
+<td><blockquote>
+<p>55</p>
+</blockquote></td>
+<td>7</td>
+<td><blockquote>
+<p>87</p>
+</blockquote></td>
+<td>W</td>
+<td><blockquote>
+<p>119</p>
+</blockquote></td>
+<td>w</td>
+<td><blockquote>
+<p>151</p>
+</blockquote></td>
+<td>Ч</td>
+<td><blockquote>
+<p>183</p>
+</blockquote></td>
+<td>╖</td>
+<td><blockquote>
+<p>215</p>
+</blockquote></td>
+<td>╫</td>
+<td><blockquote>
+<p>247</p>
+</blockquote></td>
+<td>ў</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>24</p>
+</blockquote></td>
+<td>↑</td>
+<td><blockquote>
+<p>56</p>
+</blockquote></td>
+<td>8</td>
+<td><blockquote>
+<p>88</p>
+</blockquote></td>
+<td>X</td>
+<td><blockquote>
+<p>120</p>
+</blockquote></td>
+<td>x</td>
+<td><blockquote>
+<p>152</p>
+</blockquote></td>
+<td>Ш</td>
+<td><blockquote>
+<p>184</p>
+</blockquote></td>
+<td>╕</td>
+<td><blockquote>
+<p>216</p>
+</blockquote></td>
+<td>╪</td>
+<td><blockquote>
+<p>248</p>
+</blockquote></td>
+<td>°</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>25</p>
+</blockquote></td>
+<td>↓</td>
+<td><blockquote>
+<p>57</p>
+</blockquote></td>
+<td>9</td>
+<td><blockquote>
+<p>89</p>
+</blockquote></td>
+<td>Y</td>
+<td><blockquote>
+<p>121</p>
+</blockquote></td>
+<td>y</td>
+<td><blockquote>
+<p>153</p>
+</blockquote></td>
+<td>Щ</td>
+<td><blockquote>
+<p>185</p>
+</blockquote></td>
+<td>╣</td>
+<td><blockquote>
+<p>217</p>
+</blockquote></td>
+<td>┘</td>
+<td><blockquote>
+<p>249</p>
+</blockquote></td>
+<td>∙</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>26</p>
+</blockquote></td>
+<td>→</td>
+<td><blockquote>
+<p>58</p>
+</blockquote></td>
+<td>:</td>
+<td><blockquote>
+<p>90</p>
+</blockquote></td>
+<td>Z</td>
+<td><blockquote>
+<p>122</p>
+</blockquote></td>
+<td>z</td>
+<td><blockquote>
+<p>154</p>
+</blockquote></td>
+<td>Ъ</td>
+<td><blockquote>
+<p>186</p>
+</blockquote></td>
+<td>║</td>
+<td><blockquote>
+<p>218</p>
+</blockquote></td>
+<td>┌</td>
+<td><blockquote>
+<p>250</p>
+</blockquote></td>
+<td>∙</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>27</p>
+</blockquote></td>
+<td>←</td>
+<td><blockquote>
+<p>59</p>
+</blockquote></td>
+<td>;</td>
+<td><blockquote>
+<p>91</p>
+</blockquote></td>
+<td>[</td>
+<td><blockquote>
+<p>123</p>
+</blockquote></td>
+<td>{</td>
+<td><blockquote>
+<p>155</p>
+</blockquote></td>
+<td>Ы</td>
+<td><blockquote>
+<p>187</p>
+</blockquote></td>
+<td>╗</td>
+<td><blockquote>
+<p>219</p>
+</blockquote></td>
+<td>█</td>
+<td><blockquote>
+<p>251</p>
+</blockquote></td>
+<td>√</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>28</p>
+</blockquote></td>
+<td>∟</td>
+<td><blockquote>
+<p>60</p>
+</blockquote></td>
+<td>&lt;</td>
+<td><blockquote>
+<p>92</p>
+</blockquote></td>
+<td>\</td>
+<td><blockquote>
+<p>124</p>
+</blockquote></td>
+<td>|</td>
+<td><blockquote>
+<p>156</p>
+</blockquote></td>
+<td>Ь</td>
+<td><blockquote>
+<p>188</p>
+</blockquote></td>
+<td>╝</td>
+<td><blockquote>
+<p>220</p>
+</blockquote></td>
+<td>▄</td>
+<td><blockquote>
+<p>252</p>
+</blockquote></td>
+<td>№</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>29</p>
+</blockquote></td>
+<td>↔︎</td>
+<td><blockquote>
+<p>61</p>
+</blockquote></td>
+<td>=</td>
+<td><blockquote>
+<p>93</p>
+</blockquote></td>
+<td>]</td>
+<td><blockquote>
+<p>125</p>
+</blockquote></td>
+<td>}</td>
+<td><blockquote>
+<p>157</p>
+</blockquote></td>
+<td>Э</td>
+<td><blockquote>
+<p>189</p>
+</blockquote></td>
+<td>╜</td>
+<td><blockquote>
+<p>221</p>
+</blockquote></td>
+<td>▌</td>
+<td><blockquote>
+<p>253</p>
+</blockquote></td>
+<td>¤</td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>30</p>
+</blockquote></td>
+<td>▲</td>
+<td><blockquote>
+<p>62</p>
+</blockquote></td>
+<td>&gt;</td>
+<td><blockquote>
+<p>94</p>
+</blockquote></td>
+<td>^</td>
+<td><blockquote>
+<p>126</p>
+</blockquote></td>
+<td>~</td>
+<td><blockquote>
+<p>158</p>
+</blockquote></td>
+<td>Ю</td>
+<td><blockquote>
+<p>190</p>
+</blockquote></td>
+<td>╛</td>
+<td><blockquote>
+<p>222</p>
+</blockquote></td>
+<td>▐</td>
+<td><blockquote>
+<p>254</p>
+</blockquote></td>
+<td>■</td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>31</p>
+</blockquote></td>
+<td>▼</td>
+<td><blockquote>
+<p>63</p>
+</blockquote></td>
+<td>?</td>
+<td><blockquote>
+<p>95</p>
+</blockquote></td>
+<td>_</td>
+<td><blockquote>
+<p>127</p>
+</blockquote></td>
+<td>⌂</td>
+<td><blockquote>
+<p>159</p>
+</blockquote></td>
+<td>Я</td>
+<td><blockquote>
+<p>191</p>
+</blockquote></td>
+<td>┐</td>
+<td><blockquote>
+<p>223</p>
+</blockquote></td>
+<td>▀</td>
+<td><blockquote>
+<p>255</p>
+</blockquote></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><blockquote>
+<p>Рис. 5.1</p>
+<p>Для различных компьютеров могут использоваться различные кодовые таблицы символов. Тогда текст, созданный на одном компьютере, нельзя будет без дополнительного перекодирования прочитать на другом компьютере, что очень неудобно для пользователей. Поэтому с распространением IBM-совместимых персональных компьютеров международным стандартом стала таблица кодировки ASCII (см. рис. 5.1) (American Standard Code for Information Interchange – американский стандартный код для обмена информацией). Эта таблица поддерживает восьмиразрядный двоичный код. Это значит, что каждый символ будет закодирован последовательностью из 8 нулей и единиц. Эта последовательность и будет кодом символа. Всего в таблице 2<sup>8</sup> = 256 символов.</p>
+<p>Поскольку каждый символ кодируется последовательностью 8 нулей и единиц, он занимает в памяти компьютера 8 бит или 1 байт.</p>
+<p>Пример 1. Определить код символа @.</p>
+<p>В кодовой таблице (см. рис. 5.1) символ @ имеет номер 64. Переведем число 64 из десятичной системы счисления в двоичную (можно с помощью программы Калькулятор). Получим: 1 000 000. Число 1 000 000 состоит из 7 цифр. Для получения 8-битного кода нужно добавить 0 перед числом. Получим 01000000 – это и есть двоичный код символа @.</p>
+<p>Таблица ASCII кодов состоит из двух частей. Первая часть, которую называют <strong>стандартной</strong>, содержит латинские буквы, цифры, пробел, знаки препинания и некоторые специальные символы (+, /, *, %) и др. Символы этой части таблицы имеют коды от 00000000 до 01111111 (десятичные аналоги 0–127). Вторую часть кодовой таблицы называют <strong>альтернативной</strong>. Символы альтернативной части таблицы кодируются значениями от 10000000 до 11111111 (десятичные аналоги 128–255). Она используется для кодирования символов национальных алфавитов и символов псевдографики, которые используются для рисования рамок и линий (символы с кодами 176– 223). На рис. 5.1 изображен русский вариант альтернативной части таблицы. В стандартной части кодовой таблицы коды всех символов начинаются с 0, а в альтернативной части – с 1.</p>
+<p>Пример 2. Определим по кодовой таблице на рис. 5.1 код символа Ф. Слева от буквы Ф число 148 – ее десятичный код. Переведем число 148 в двоичную систему счисления. Получим 10010100, являющееся двоичным кодом буквы Ф.</p>
+<p>Пример 3. Декодируем последовательность кодов:</p>
+<p>10101000 10101101 11100100 10101110 11100000 10101100 10100000 11100010 10101000 10101010 10100000</p>
+<p>Для этого заменим каждый двоичный код его десятичным аналогом и получим: 168 173 228 174 224 172 160 226 168 170 160</p>
+<p>Теперь в кодовой таблице найдем соответствующие символы и получим:</p>
+<p>и н ф о р м а т и к а</p>
+<p>Пример 4. Определим шестнадцатеричный код символа Z. Для этого найдем в таблице букву Z. Рядом с ней число 90. Переведем десятичное число 90 в шестнадцатеричную систему счисления. Получим 5А.</p>
+<p>Обратите внимание на то, что в кодовой таблице символы латинского и русского алфавитов (прописные и строчные) расположены в алфавитном порядке. Только между символами «п» и «р» располагаются символы псевдографики. Десятичные цифры также расположены в порядке возрастания их числовых значений. Это правило обычно соблюдается и в других кодовых таблицах. Благодаря такому расположению понятие «алфавитный порядок» сохраняется и в компьютерном представлении текстовой информации.</p>
+<p>Кодовые таблицы стандарта ASCII – не единственные кодовые таблицы, используемые для кодирования текстовой информации. В настоящее время разработана кодировка Unicode (Юникод). В этой кодировке компьютерный алфавит состоит не из 256, а из 65536 символов. Для кодирования одного символа используется последовательность из 0 и 1 длины 16. При такой кодировке каждый символ будет занимать в памяти компьютера 2 байта. Эту кодировку поддерживают ОС Windows NT, 2000, XP, 2003. Для просмотра кодовой таблицы на вашем компьютере необходимо выполнить команду Пуск <strong>→</strong> Программы <strong>→</strong> Стандартные <strong>→</strong> Служебные <strong>→</strong> Таблица символов (рис. 5.2). Для определения кода символа нужно выбрать этот символ в таблице. На всплывающей подсказке и в нижней части окна будет указан код символа в шестнадцатеричной системе счисления и название данного символа (на английском языке). Для поиска символа, соответствующего какому-либо коду, нужно ввести шестнадцатеричный код символа в поле «Найти Юникод».</p>
+<p>Стандартная часть кодовой таблицы ASCII совпадает с началом таблицы кодировки Unicode. Только перед шестнадцатеричным кодом символа добавляется еще два нуля. Например: шестнадцатеричный код символа Z в кодировке ASCII – 5А, а в кодировке Unicode – 005А. Поэтому тексты, содержащие символы, расположенные в стандартной части кодовой таблицы ASCII (цифры, буквы английского алфавита), будут без труда читаться и в кодировке Unicode. Русские символы в таблице ASCII имеют коды, начиная с шестнадцатеричного числа 80<sub>16</sub> = 128<sub>10</sub>, а в таблице Unicode – с числа 0410 (код прописной буквы А). Поэтому тексты на русском языке, набранные в кодировке ASCII будут неверно отображаться при просмотре в ОС, поддерживающих стандарт Unicode. Для правильного просмотра текст необходимо преобразовать. Сделать это можно при открытии документа в некоторых текстовых редакторах (например, Word), поддерживающих различные кодировки.</p>
+<p><img alt="Рис. 5.2" class="doc-img" loading="lazy" src="../images/image317.jpg"/></p>
+<p>Рис. 5.2</p>
+<p>Пример 5. Слово <strong>диск</strong> в кодировке ASCII будет закодировано следующей последовательностью шестнадцатеричных кодов: A4 A8 E1 AA (164 189 225 170 в десятичном представлении). Этой последовательности кодов в кодировке Unicode будут соответствовать символы:</p>
+<p>¤ ¨ á ª .</p>
+<p>В кодировке Unicode слово <strong>диск</strong> будет закодировано следующей последовательностью шестнадцатеричных кодов: 0434 0438 0441 043A.</p>
+<p>Тексты вводятся в память компьютера в основном с помощью клавиатуры. На клавишах написаны знакомые нам буквы, цифры, знаки препинания и другие символы. Нажатие на определенную клавишу кодирует символ и в памяти компьютера он хранится в форме двоичного кода. При выводе символа на экран монитора внешний вид символа восстанавливается по его двоичному коду. Кодирование и декодирование текстовой информации происходит также при записи текста в файл на компьютерный носитель и считывании текста из файла.</p>
+</blockquote><h2 class="inner-heading" id="вопросы-31">Вопросы </h2><ol type="1">
+<li><p>Что такое алфавит?</p></li>
+<li><p>Как кодируются символы?</p></li>
+<li><p>Как узнать двоичный код символа из кодовой таблицы ASCII?</p></li>
+<li><p>Как узнать шестнадцатеричный код символа из кодовой таблицы ASCII?</p></li>
+<li><p>В чем разница кодирования текстовой информации при использовании кодовых таблиц ASCII и Unicode?</p></li>
+<li><p>Как посмотреть кодовую таблицу, используемую на вашем компьютере? Как по ней определить код символа?</p></li>
+</ol></div>
+
+<div aria-label="Переход между разделами (внизу страницы)" class="pagenav-bottom"><a class="pn pn-prev" href="../glava4/4.12.html"><span aria-hidden="true">←</span> Назад: 4.12</a><a class="pn pn-home" href="../index.html">На главную</a><a class="pn pn-next" href="5.2.html">Далее: 5.2 <span class="pn-title">Обработка текстовой информации</span> <span aria-hidden="true">→</span></a></div></main>
+<nav aria-label="Оглавление учебника" class="sidebar" id="toc">
+<a class="nav-home" href="../index.html">Главная</a>
+<div class="nav-title">Оглавление</div>
+<ul class="nav-chapters">
+<li class="nav-chapter"><details data-ch="1"><summary>Глава 1. Информационные технологии в современном обществе</summary><ul class="nav-subs">
+<li><a href="../glava1/1.1.html">1.1. Информационное общество. Информатизация</a></li>
+<li><a href="../glava1/1.2.html">1.2. Информационная культура человека</a></li>
+<li><a href="../glava1/1.3.html">1.3. Информация. Виды и свойства информации</a></li>
+<li><a href="../glava1/1.4.html">1.4. Представление информации</a></li>
+<li><a href="../glava1/1.5.html">1.5. Меры информации</a></li>
+<li><a href="../glava1/1.6.html">1.6. Информационные модели</a></li>
+<li><a href="../glava1/1.7.html">1.7. Системы и информационные системы</a></li>
+<li><a href="../glava1/1.8.html">1.8. Технологии и информационные технологии</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="2"><summary>Глава 2. Техническое обеспечение компьютера</summary><ul class="nav-subs">
+<li><a href="../glava2/2.1.html">2.1. Состав персонального компьютера</a></li>
+<li><a href="../glava2/2.2.html">2.2. Аппаратное обеспечение современного компьютера</a></li>
+<li><a href="../glava2/2.3.html">2.3. Внешние устройства компьютера</a></li>
+<li><a href="../glava2/2.4.html">2.4. Выбор аппаратного обеспечения компьютера</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="3"><summary>Глава 3. Системное программное обеспечение компьютера</summary><ul class="nav-subs">
+<li><a href="../glava3/3.1.html">3.1. Программное обеспечение компьютера и его классификация</a></li>
+<li><a href="../glava3/3.2.html">3.2. Назначение и возможности операционных систем</a></li>
+<li><a href="../glava3/3.3.html">3.3. Основные объекты ОС Windows</a></li>
+<li><a href="../glava3/3.4.html">3.4. Файловая система</a></li>
+<li><a href="../glava3/3.5.html">3.5. Панель Управления</a></li>
+<li><a href="../glava3/3.6.html">3.6. Работа с приложениями</a></li>
+<li><a href="../glava3/3.7.html">3.7. Архивация данных</a></li>
+<li><a href="../glava3/3.8.html">3.8. Защита информации и программного обеспечения</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="4"><summary>Глава 4. Коммуникационные технологии</summary><ul class="nav-subs">
+<li><a href="../glava4/4.1.html">4.1. Структура компьютерных сетей</a></li>
+<li><a href="../glava4/4.2.html">4.2. Глобальная компьютерная сеть Интернет</a></li>
+<li><a href="../glava4/4.3.html">4.3. Всемирная информационная паутина (World Wide Web)</a></li>
+<li><a href="../glava4/4.4.html">4.4. Работа с браузерами</a></li>
+<li><a href="../glava4/4.5.html">4.5. Поиск информации в Интернет</a></li>
+<li><a href="../glava4/4.6.html">4.6. Оценка результатов поиска в сети</a></li>
+<li><a href="../glava4/4.7.html">4.7. Способы сохранения информации из сети Интернет</a></li>
+<li><a href="../glava4/4.8.html">4.8. Обмен информацией в Интернет</a></li>
+<li><a href="../glava4/4.9.html">4.9. Средства обмена информацией в режиме реального времени</a></li>
+<li><a href="../glava4/4.10.html">4.10. Группы новостей в сети Интернет</a></li>
+<li><a href="../glava4/4.11.html">4.11. Телекоммуникации в образовании и культуре</a></li>
+<li><a href="../glava4/4.12.html">4.12. Коммерческая и рекламная деятельность в сети Интернет</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="5" open=""><summary>Глава 5. Технология обработки текстовой информации</summary><ul class="nav-subs">
+<li><a aria-current="page" class="active" href="../glava5/5.1.html">5.1. Текстовая информация и компьютер</a></li>
+<li><a href="../glava5/5.2.html">5.2. Обработка текстовой информации</a></li>
+<li><a href="../glava5/5.3.html">5.3. Редактирование текстового документа</a></li>
+<li><a href="../glava5/5.4.html">5.4. Форматирование текстового документа</a></li>
+<li><a href="../glava5/5.5.html">5.5. Подготовка документа к печати</a></li>
+<li><a href="../glava5/5.6.html">5.6. Создание и оформление таблиц</a></li>
+<li><a href="../glava5/5.7.html">5.7. Вставка объектов в текстовый документ</a></li>
+<li><a href="../glava5/5.8.html">5.8. Работа со стилями</a></li>
+<li><a href="../glava5/5.9.html">5.9. Создание оглавления</a></li>
+<li><a href="../glava5/5.10.html">5.10. Ссылки</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="6"><summary>Глава 6. Технология работы с электронными таблицами</summary><ul class="nav-subs">
+<li><a href="../glava6/6.1.html">6.1. Электронные таблицы</a></li>
+<li><a href="../glava6/6.2.html">6.2. Создание электронной таблицы</a></li>
+<li><a href="../glava6/6.3.html">6.3. Редактирование электронной таблицы</a></li>
+<li><a href="../glava6/6.4.html">6.4. Сохранение, загрузка и вывод на печать электронной таблицы</a></li>
+<li><a href="../glava6/6.5.html">6.5. Форматирование электронной таблицы</a></li>
+<li><a href="../glava6/6.6.html">6.6. Обработка данных и расчеты в таблице</a></li>
+<li><a href="../glava6/6.7.html">6.7. Использование встроенных функций</a></li>
+<li><a href="../glava6/6.8.html">6.8. Построение диаграмм</a></li>
+<li><a href="../glava6/6.9.html">6.9. Списки и работа с ними</a></li>
+<li><a href="../glava6/6.10.html">6.10. Слияние документов</a></li>
+<li><a href="../glava6/6.11.html">6.11. Обмен информацией между приложениями</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="7"><summary>Глава 7. Мультимедийные компьютерные презентации</summary><ul class="nav-subs">
+<li><a href="../glava7/7.1.html">7.1. Мультимедиа. Состав мультимедиа</a></li>
+<li><a href="../glava7/7.2.html">7.2. Аппаратные средства и программное обеспечение мультимедиа</a></li>
+<li><a href="../glava7/7.3.html">7.3. Создание мультимедийной презентации</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="8"><summary>Глава 8. Технология обработки растровой графической информации</summary><ul class="nav-subs">
+<li><a href="../glava8/8.1.html">8.1. Кодирование графической информации</a></li>
+<li><a href="../glava8/8.2.html">8.2. Основные возможности Adobe Photoshop и элементы его интерфейса</a></li>
+<li><a href="../glava8/8.3.html">8.3. Рисование в графическом редакторе Photoshop</a></li>
+<li><a href="../glava8/8.4.html">8.4. Операции с фрагментами изображений</a></li>
+<li><a href="../glava8/8.5.html">8.5. Инструменты редактирования изображений</a></li>
+<li><a href="../glava8/8.6.html">8.6. Оптимизация изображений</a></li>
+</ul></details></li>
+<li class="nav-chapter"><a class="chapter-link" href="../uprazhneniya/uprazhneniya.html">Упражнения</a></li>
+<li class="nav-chapter"><a class="chapter-link" href="../literatura/literatura.html">Литература</a></li>
+</ul>
+<div class="nav-title">Дополнительно</div><ul class="nav-extra">
+<li><a class="test-link" href="../test/test.html">Тест</a></li></ul></nav>
+</div>
+<footer class="site-footer">
+<p>Электронный учебник · «Современные информационные технологии»</p>
+</footer>
+<script src="../js/site.js"></script></body>
+</html>

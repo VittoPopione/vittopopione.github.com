@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Кубок">
+  <circle cx="100" cy="100" r="92" fill="#fff3c4"/>
+  <path d="M60 45h80v40c0 24-18 40-40 40s-40-16-40-40z" fill="#f2b705" stroke="#1a1a1a" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M60 58H38c0 22 10 34 26 38M140 58h22c0 22-10 34-26 38" fill="none" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round"/>
+  <rect x="90" y="125" width="20" height="22" fill="#d99e00" stroke="#1a1a1a" stroke-width="6"/>
+  <rect x="68" y="147" width="64" height="16" rx="4" fill="#1a1a1a"/>
+  <path d="M100 62l7 14 15 2-11 11 3 15-14-8-14 8 3-15-11-11 15-2z" fill="#fff" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round"/>
+</svg>

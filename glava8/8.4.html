@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>8.4. Операции с фрагментами изображений — Современные информационные технологии</title>
+<link href="../css/style.css" rel="stylesheet"/>
+<meta content="light dark" name="color-scheme"/><script src="../js/theme.js"></script><noscript><style>.sidebar{display:block !important}.menu-btn{display:none !important}</style></noscript></head>
+<body><a class="skip-link" href="#main">Перейти к содержанию</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="../index.html">
+<span class="emblem-card"><img alt="Герб УГГУ" class="emblem" src="../images/emblem.jpg"/></span>
+<span class="brand-text">Уральский государственный горный университет</span>
+</a>
+<div class="header-actions">
+<button aria-pressed="false" class="theme-btn" id="theme-toggle" title="Переключить светлую и тёмную тему" type="button"><span class="theme-label">Тёмная тема</span></button>
+<button aria-controls="toc" aria-expanded="false" class="menu-btn" id="menu-toggle" type="button">Оглавление</button>
+</div>
+</div>
+</header>
+<div class="page-layout">
+<main class="content" id="main" tabindex="-1">
+<div aria-label="Переход между разделами" class="pagenav-top"><a class="pn pn-prev" href="8.3.html"><span aria-hidden="true">←</span> Назад: 8.3</a><a class="pn pn-home" href="../index.html">На главную</a><a class="pn pn-next" href="8.5.html">Далее: 8.5 <span class="pn-title">Инструменты редактирования изображений</span> <span aria-hidden="true">→</span></a></div><h1 class="page-title">8.4. Операции с фрагментами изображений</h1>
+<p class="chapter-breadcrumb">Глава 8. Технология обработки растровой графической информации</p>
+<div class="doc-content"><h2 class="inner-heading" id="операция-выделение">8.4.1 Операция «выделение» </h2><blockquote>
+<p>При работе с изображениями очень часто возникает необходимость в обработке не всего изображения, а его части. Когда на изображении есть выделенная активная область, то редактировать можно только ее, остальная часть изображения защищена. Границы выделенной области представляют собой перемещаемую рамку. Сам процесс выделения аналогичен действиям, выполняемым в графическом редакторе Paint.</p>
+</blockquote><p><img alt="Рис. 8.20" class="doc-img" loading="lazy" src="../images/image716.jpg"/></p><blockquote>
+<p>Рис. 8.20.</p>
+<p>Рассмотрим создание выделенной области с помощью инструментов <strong>Прямоугольная</strong> <strong>область</strong> (Rectangular Marquee), <strong>Овальная</strong> <strong>область</strong> (Elliptical Marquee), <strong>Лассо</strong> (Lasso), <strong>Полигональное</strong> <strong>лассо</strong> (Polygon Lasso),</p>
+<p><strong>Магнитное</strong> <strong>лассо</strong> (Magnetic Lasso) и <strong>Волшебная</strong> <strong>палочка</strong> (Magic Wand)</p>
+<p>(рис. 8.20).</p>
+<p>Операции выделения мы будем рассматривать на одном слое.</p>
+<p>С понятием слоя вы уже знакомы из базового курса информатики.</p>
+<p>В следующих подразделах мы более подробно рассмотрим работу со слоями.</p>
+<p>Для выделения прямоугольной или эллиптической области необходимо активировать инструмент <strong>Прямоугольная</strong> <strong>область</strong> или <strong>Овальная</strong> <strong>область</strong>. Сам процесс выделения аналогичен действиям, выполняемым в графическом редакторе Paint.</p>
+<p>Результат применения инструмента выделения Прямоугольная область показан на рис. 8.21.</p>
+</blockquote><p><img alt="Рис. 8.21" class="doc-img" loading="lazy" src="../images/image721.jpg"/></p><blockquote>
+<p>Рис. 8.21.</p>
+<p>Для выделения области изображения с помощью инструмента <strong>Лассо</strong> необходимо войти в меню <strong>Лассо</strong> и выбрать нужный инструмент: <strong>Лассо</strong>, <strong>Полигональное</strong> <strong>лассо</strong> или <strong>Магнитное</strong> <strong>лассо</strong>.</p>
+<p>Инструмент <strong>Лассо</strong> или <strong>Полигональное</strong> <strong>лассо</strong> выделяет изображение, как показано на рис. 8.22.</p>
+</blockquote><p><img alt="Рис. 8.22" class="doc-img" loading="lazy" src="../images/image722.jpg"/></p><blockquote>
+<p>Рис. 8.22.</p>
+<p>Инструмент <strong>Магнитное</strong> <strong>лассо</strong> автоматически создает выделенную область. Линия, определяющая границу выделенной области, как бы «прилипает» к ближайшему отличительному оттенку цвета или тени, который определяет границу фигуры (рис. 8.23).</p>
+</blockquote><p><img alt="Рис. 8.23" class="doc-img" loading="lazy" src="../images/image724.jpg"/></p><blockquote>
+<p>Рис. 8.23.</p>
+<p>Особым инструментом является инструмент <strong>Волшебная</strong> <strong>палочка</strong>. Его особенностью является выделение участков изображения не по форме, как у предыдущих инструментов выделения, а по оттенку цвета. Поэтому волшебную палочку удобно использовать при выделении участков, близких по цвету (рис. 8.24).</p>
+</blockquote><p><img alt="Рис. 8.24" class="doc-img" loading="lazy" src="../images/image742.jpg"/></p><blockquote>
+<p>Рис. 8.24</p>
+<p>Параметр <strong>Допуск</strong> (Tolerance), или <strong>Обратная</strong> <strong>чувствительность</strong>, регулирует диапазон отклонения от цвета, на котором был произведен щелчок, и определяется значением от 1 до 255. Чем выше это значение, тем шире диапазон выделяемых оттенков (рис. 8.25).</p>
+</blockquote><p><img alt="Рис. 8.25" class="doc-img" loading="lazy" src="../images/image743.jpg"/></p><blockquote>
+<p>Рис. 8.25</p>
+<p>Иногда возникает необходимость в удалении выделенной области. Чтобы удалить выделенную область, нажмите клавишу Delete. Можно также воспользоваться командой <strong>Редактирование</strong> → <strong>Очистить</strong> (Edit → Cut). При удалении из слоя выделенного участка его место становится прозрачным, из фона – закрашивается цветом фона. Чтобы поменять местами выделенную и невыделенную области, выполните команду <strong>Выделить</strong> → <strong>Инвертировать</strong></p>
+<p>(Select → Inverse) (рис. 8.26).</p>
+</blockquote><p><img alt="Рис. 8.26" class="doc-img" loading="lazy" src="../images/image744.jpg"/></p><blockquote>
+<p>Рис. 8.26</p>
+</blockquote><h2 class="inner-heading" id="трансформация-объекта">8.4.2 Трансформация объекта </h2><blockquote>
+<p>Над изображениями в процессе работы приходится выполнять разные преобразования, или трансформировать их. Под <strong>трансформацией</strong> растрового изображения понимается изменение его формы: <strong>масштабирование</strong> (изменение размеров), <strong>поворот</strong>, <strong>наклон</strong>. Для того чтобы выполнить трансформацию, выберите команду <strong>Редактирование</strong> → Контур <strong>трансформации</strong> → <strong>Масштаб</strong> (Edit → Transform → Scale), <strong>Поворот</strong> (Rotate), <strong>Наклон</strong> (Skew), <strong>Искривление</strong> (Distort ) или <strong>Перспектива</strong> (Perspective), <strong>Отразить</strong> <strong>горизонтально</strong> (Flip Horizontal) или <strong>Отразить</strong> <strong>вертикально</strong> (Flip Vertical) (рис. 8.27).</p>
+</blockquote><p><img alt="Рис. 8.27" class="doc-img" loading="lazy" src="../images/image745.jpg"/></p><blockquote>
+<p>Рис. 8.27</p>
+<p>Пример. Выполнить трансформацию кленового листа (рис. 8.28).</p>
+</blockquote><ol type="1">
+<li><p>Нарисуйте кленовый лист с помощью инструмента Форма пользователя (рис. 8.28, <em>1</em>).</p></li>
+</ol><blockquote>
+<p><img alt="Иллюстрация к разделу 8.4" class="doc-img" loading="lazy" src="../images/image746.jpg"/></p>
+</blockquote><ol start="2" type="1">
+<li><p>Примените к листу заливку (рис. 8.28, <em>2</em>), для инструмента <strong>Форма</strong> пользователя используется палитра <strong>Стиль</strong> <strong>слоя</strong> и <strong>Цвет</strong> (см. рис.</p></li>
+</ol><blockquote>
+<p>8.12).</p>
+</blockquote><ol start="3" type="1">
+<li><p>Для того чтобы уменьшить или увеличить кленовый лист, выберите команду <strong>Редактирование</strong> → <strong>Контур</strong> <strong>трансформации</strong> → <strong>Масштаб</strong>.</p></li>
+</ol><blockquote>
+<p>Вокруг листа появится рамка (рис. 8.28, <em>3</em>).</p>
+</blockquote><ol start="4" type="1">
+<li><p>Чтобы пропорционально уменьшить или увеличить, надо потянуть за двойную стрелку по диагонали (как в программе Paint). Для того чтобы зафиксировать внесенные изменения, дважды щелкните мышью внутри габаритной рамки либо нажмите клавишу Enter</p></li>
+</ol><blockquote>
+<p>(рис. 8.28, <em>4</em>).</p>
+</blockquote><ol start="5" type="1">
+<li><p>Выполните команду <strong>Редактирование</strong> → <strong>Контур</strong> <strong>трансформации</strong> → <strong>Искривление</strong> (Distort), и вы получите изображение показанное на рис. 8.28, <em>5</em>.</p></li>
+<li><p>Чтобы изображение получилось в перспективе выполните команду</p></li>
+</ol><p><strong>Редактирование</strong> → <strong>Контур</strong> <strong>трансформации</strong> → <strong>Перспектива</strong></p><blockquote>
+<p>(Perspective ) (рис. 8.28, <em>6</em>).</p>
+<p>Чтобы отменить трансформацию, щелкните по кнопке отмены или нажмите клавишу Esc.</p>
+</blockquote><h2 class="inner-heading" id="использование-видов-заливок">8.4.3 Использование видов заливок </h2><blockquote>
+<p>Выбрать цвет и залить объект можно несколькими способами. Задать цвет движками на палитре <strong>Цвет</strong> (Color) (рис. 8.29). Щелкнув по верхнему цветному квадратику, можно подобрать первый цвет, по нижнему –второй.</p>
+</blockquote><p><img alt="Рис. 8.29" class="doc-img" loading="lazy" src="../images/image747.jpg"/></p><blockquote>
+<p>Рис. 8.29</p>
+<p>Выбрать один из цветов в палитре <strong>Образцы</strong> (Swatches) (рис. 8.30), щелкнуть мышкой по выбранному цвету</p>
+</blockquote><p><img alt="Иллюстрация к разделу 8.4" class="doc-img" loading="lazy" src="../images/image748.jpg"/></p><blockquote>
+<p>Рис. 8.30 Щелкнуть мышкой по первому или второму квадрату на панели инструментов (рис. 8.31, <em>1</em>) и задать для него цвет в диалоговом окне Сборщик цветов (Color Picker) (рис. 8.31, <em>2</em>).</p>
+</blockquote><p><img alt="Рис. 8.31" class="doc-img" loading="lazy" src="../images/image749.jpg"/></p><blockquote>
+<p>Рис. 8.31</p>
+<p>Цвет можно взять прямо с рисунка – инструментом <strong>Пипетка</strong> (Eyedropper). Щелчок пипеткой по рисунку «заряжает» первый цвет, а щелчок с клавишей Alt – второй.</p>
+<p><strong>Способ 1.</strong> Инструмент <strong>Ведро с краской</strong> (Paint Bucket) заливает цветом или узором области объекта. Этим инструментом можно воспользоваться, не создавая выделенную область. <strong>Ведро с краской</strong> (Paint Bucket) заливает цветом первого квадрата на панели инструментов (см. рис. 8.29, <em>1</em>).</p>
+<p>Для заливки объекта узором на панели опций установите значение <strong>Шаблон</strong> (Pattern) и выберите подходящий рисунок на панели выбора</p>
+<p>(рис. 8.32).</p>
+</blockquote><p><img alt="Рис. 8.32" class="doc-img" loading="lazy" src="../images/image751.jpg"/></p><blockquote>
+<p>Рис. 8.32</p>
+<p><strong>Способ 2.</strong> Инструмент <strong>Градиент</strong> (Gradient) в отличие от ведерка заливает рисунок не одним сплошным цветом, а с переходами. Чтобы выполнить заливку, надо провести этим инструментом линию на рисунке (рис. 8.33). Тем самым вы укажете программе начальную и конечную точки градиента.</p>
+</blockquote><p><img alt="Рис. 8.33" class="doc-img" loading="lazy" src="../images/image754.jpg"/></p><blockquote>
+<p>Рис. 8.33.</p>
+<p>На рис. 8.34 показана панель настроек этого инструмента, где развернут список стандартных градиентов.</p>
+<p><img alt="Рис. 8.34" class="doc-img" loading="lazy" src="../images/image755.jpg"/></p>
+<p>Рис. 8.34.</p>
+</blockquote><p>Кроме вида градиента, мы должны выбрать также его форму (рис. 8.35): 1 – линейный градиент, 2 – радиальный градиент, 3 – угловой градиент, 4 – зеркальный градиент, 5 – ромбический («брильянтовый»).</p><p><img alt="Рис. 8.35" class="doc-img" loading="lazy" src="../images/image756.jpg"/></p><blockquote>
+<p>Рис. 8.35</p>
+<p>Пример. Нарисовать вазу с цветами, используя инструменты выделения, градиентную заливку, трансформацию, копирование, вставку.</p>
+</blockquote><p><img alt="Рис. 8.36" class="doc-img" loading="lazy" src="../images/image757.jpg"/></p><blockquote>
+<p>Рис. 8.36</p>
+</blockquote><ol type="1">
+<li><blockquote>
+<p>Инструментами <img alt="" class="doc-img" loading="lazy" src="../images/image758.jpg"/><img alt="" class="doc-img" loading="lazy" src="../images/image760.jpg"/> рисуем вазу. Используя кнопки, позволяющие добавлять и вычитать выделения <img alt="" class="doc-img" loading="lazy" src="../images/image761.jpg"/>. Затем применим <img alt="" class="doc-img" loading="lazy" src="../images/image762.jpg"/></p>
+</blockquote></li>
+</ol><blockquote>
+<p>градиентную заливку и заливаем нашу вазу. Снимаем выделение</p>
+<p>(рис. 8.36, <em>1</em>).</p>
+</blockquote><ol start="2" type="1">
+<li><blockquote>
+<p>Открываем изображение с цветами. Берем инструмент <strong>полигональное</strong> <strong>лассо</strong> и выделяем один цветочек. Выполним команду <strong>Редактирование</strong> → <strong>Копировать</strong>.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Открываем изображение с вазой. При помощи команды <strong>Редактирование</strong> → <strong>Вставка</strong> вставляем цветок. Используя трансформацию, придаем цветку нужную форму и размер. Можно изменить масштаб и наклон.</p>
+</blockquote></li>
+<li><blockquote>
+<p>При помощи копирования этот же цветок несколько раз вставляем в вазочку. Выполнить команду <strong>Редактирование</strong> → <strong>Копировать</strong> и команду <strong>Редактирование</strong> → <strong>Вставить</strong>. Можно изменить масштаб и наклон. Работу можно выполнять в одном слое.</p>
+</blockquote></li>
+</ol><h2 class="inner-heading" id="использование-инструмента-ластик-для-фона">8.4.4 Использование инструмента Ластик для фона </h2><blockquote>
+<p>Инструмент <strong>Ластик</strong> <strong>для</strong> <strong>фона</strong> (Background Eraser) делает области, прозрачными или заливает их фоновым цветом. Достоинство этого инструмента заключается в том, что можно осуществлять контроль за определенными критериями, например стирать соседние (смежные) или несмежные области. Аккуратно выбрав кисть, можно контролировать размер стираемой области и регулировать мягкость ее границ (рис. 8.37).</p>
+<p><img alt="Иллюстрация к разделу 8.4" class="doc-img" loading="lazy" src="../images/image763.jpg"/></p>
+<p>Рис. 8.37 Использование инструмента <strong>Волшебный</strong> <strong>ластик</strong> (Magic Eraser) позволяет стирать пиксели простым щелчком мыши, а не перетаскиванием курсора. Он стирает точки, цвет которых с учетом заданного допуска похож на цвет пикселя, по которому вы щелкнули. Этот инструмент работает так же, как и инструмент <strong>Ведро</strong> <strong>с</strong> <strong>краской</strong> (Paint Bucket), выполняя заливку цветом фона.</p>
+</blockquote><h2 class="inner-heading" id="вопросы-51">Вопросы </h2><ol type="1">
+<li><p>Какие инструменты выделения вы знаете?</p></li>
+<li><p>Опишите способы создания выделенной области с помощью инструментов</p></li>
+</ol><p>Прямоугольная область, Овальная область.</p><ol start="3" type="1">
+<li><p>Опишите способы создания выделенной области с помощью инструментов Лассо, Полигональное лассо, Магнитное лассо и Волшебная палочка.</p></li>
+<li><p>Что мы понимаем под трансформацией растрового изображения? Какие виды трансформации вы знаете?</p></li>
+</ol></div>
+
+<div aria-label="Переход между разделами (внизу страницы)" class="pagenav-bottom"><a class="pn pn-prev" href="8.3.html"><span aria-hidden="true">←</span> Назад: 8.3</a><a class="pn pn-home" href="../index.html">На главную</a><a class="pn pn-next" href="8.5.html">Далее: 8.5 <span class="pn-title">Инструменты редактирования изображений</span> <span aria-hidden="true">→</span></a></div></main>
+<nav aria-label="Оглавление учебника" class="sidebar" id="toc">
+<a class="nav-home" href="../index.html">Главная</a>
+<div class="nav-title">Оглавление</div>
+<ul class="nav-chapters">
+<li class="nav-chapter"><details data-ch="1"><summary>Глава 1. Информационные технологии в современном обществе</summary><ul class="nav-subs">
+<li><a href="../glava1/1.1.html">1.1. Информационное общество. Информатизация</a></li>
+<li><a href="../glava1/1.2.html">1.2. Информационная культура человека</a></li>
+<li><a href="../glava1/1.3.html">1.3. Информация. Виды и свойства информации</a></li>
+<li><a href="../glava1/1.4.html">1.4. Представление информации</a></li>
+<li><a href="../glava1/1.5.html">1.5. Меры информации</a></li>
+<li><a href="../glava1/1.6.html">1.6. Информационные модели</a></li>
+<li><a href="../glava1/1.7.html">1.7. Системы и информационные системы</a></li>
+<li><a href="../glava1/1.8.html">1.8. Технологии и информационные технологии</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="2"><summary>Глава 2. Техническое обеспечение компьютера</summary><ul class="nav-subs">
+<li><a href="../glava2/2.1.html">2.1. Состав персонального компьютера</a></li>
+<li><a href="../glava2/2.2.html">2.2. Аппаратное обеспечение современного компьютера</a></li>
+<li><a href="../glava2/2.3.html">2.3. Внешние устройства компьютера</a></li>
+<li><a href="../glava2/2.4.html">2.4. Выбор аппаратного обеспечения компьютера</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="3"><summary>Глава 3. Системное программное обеспечение компьютера</summary><ul class="nav-subs">
+<li><a href="../glava3/3.1.html">3.1. Программное обеспечение компьютера и его классификация</a></li>
+<li><a href="../glava3/3.2.html">3.2. Назначение и возможности операционных систем</a></li>
+<li><a href="../glava3/3.3.html">3.3. Основные объекты ОС Windows</a></li>
+<li><a href="../glava3/3.4.html">3.4. Файловая система</a></li>
+<li><a href="../glava3/3.5.html">3.5. Панель Управления</a></li>
+<li><a href="../glava3/3.6.html">3.6. Работа с приложениями</a></li>
+<li><a href="../glava3/3.7.html">3.7. Архивация данных</a></li>
+<li><a href="../glava3/3.8.html">3.8. Защита информации и программного обеспечения</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="4"><summary>Глава 4. Коммуникационные технологии</summary><ul class="nav-subs">
+<li><a href="../glava4/4.1.html">4.1. Структура компьютерных сетей</a></li>
+<li><a href="../glava4/4.2.html">4.2. Глобальная компьютерная сеть Интернет</a></li>
+<li><a href="../glava4/4.3.html">4.3. Всемирная информационная паутина (World Wide Web)</a></li>
+<li><a href="../glava4/4.4.html">4.4. Работа с браузерами</a></li>
+<li><a href="../glava4/4.5.html">4.5. Поиск информации в Интернет</a></li>
+<li><a href="../glava4/4.6.html">4.6. Оценка результатов поиска в сети</a></li>
+<li><a href="../glava4/4.7.html">4.7. Способы сохранения информации из сети Интернет</a></li>
+<li><a href="../glava4/4.8.html">4.8. Обмен информацией в Интернет</a></li>
+<li><a href="../glava4/4.9.html">4.9. Средства обмена информацией в режиме реального времени</a></li>
+<li><a href="../glava4/4.10.html">4.10. Группы новостей в сети Интернет</a></li>
+<li><a href="../glava4/4.11.html">4.11. Телекоммуникации в образовании и культуре</a></li>
+<li><a href="../glava4/4.12.html">4.12. Коммерческая и рекламная деятельность в сети Интернет</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="5"><summary>Глава 5. Технология обработки текстовой информации</summary><ul class="nav-subs">
+<li><a href="../glava5/5.1.html">5.1. Текстовая информация и компьютер</a></li>
+<li><a href="../glava5/5.2.html">5.2. Обработка текстовой информации</a></li>
+<li><a href="../glava5/5.3.html">5.3. Редактирование текстового документа</a></li>
+<li><a href="../glava5/5.4.html">5.4. Форматирование текстового документа</a></li>
+<li><a href="../glava5/5.5.html">5.5. Подготовка документа к печати</a></li>
+<li><a href="../glava5/5.6.html">5.6. Создание и оформление таблиц</a></li>
+<li><a href="../glava5/5.7.html">5.7. Вставка объектов в текстовый документ</a></li>
+<li><a href="../glava5/5.8.html">5.8. Работа со стилями</a></li>
+<li><a href="../glava5/5.9.html">5.9. Создание оглавления</a></li>
+<li><a href="../glava5/5.10.html">5.10. Ссылки</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="6"><summary>Глава 6. Технология работы с электронными таблицами</summary><ul class="nav-subs">
+<li><a href="../glava6/6.1.html">6.1. Электронные таблицы</a></li>
+<li><a href="../glava6/6.2.html">6.2. Создание электронной таблицы</a></li>
+<li><a href="../glava6/6.3.html">6.3. Редактирование электронной таблицы</a></li>
+<li><a href="../glava6/6.4.html">6.4. Сохранение, загрузка и вывод на печать электронной таблицы</a></li>
+<li><a href="../glava6/6.5.html">6.5. Форматирование электронной таблицы</a></li>
+<li><a href="../glava6/6.6.html">6.6. Обработка данных и расчеты в таблице</a></li>
+<li><a href="../glava6/6.7.html">6.7. Использование встроенных функций</a></li>
+<li><a href="../glava6/6.8.html">6.8. Построение диаграмм</a></li>
+<li><a href="../glava6/6.9.html">6.9. Списки и работа с ними</a></li>
+<li><a href="../glava6/6.10.html">6.10. Слияние документов</a></li>
+<li><a href="../glava6/6.11.html">6.11. Обмен информацией между приложениями</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="7"><summary>Глава 7. Мультимедийные компьютерные презентации</summary><ul class="nav-subs">
+<li><a href="../glava7/7.1.html">7.1. Мультимедиа. Состав мультимедиа</a></li>
+<li><a href="../glava7/7.2.html">7.2. Аппаратные средства и программное обеспечение мультимедиа</a></li>
+<li><a href="../glava7/7.3.html">7.3. Создание мультимедийной презентации</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="8" open=""><summary>Глава 8. Технология обработки растровой графической информации</summary><ul class="nav-subs">
+<li><a href="../glava8/8.1.html">8.1. Кодирование графической информации</a></li>
+<li><a href="../glava8/8.2.html">8.2. Основные возможности Adobe Photoshop и элементы его интерфейса</a></li>
+<li><a href="../glava8/8.3.html">8.3. Рисование в графическом редакторе Photoshop</a></li>
+<li><a aria-current="page" class="active" href="../glava8/8.4.html">8.4. Операции с фрагментами изображений</a></li>
+<li><a href="../glava8/8.5.html">8.5. Инструменты редактирования изображений</a></li>
+<li><a href="../glava8/8.6.html">8.6. Оптимизация изображений</a></li>
+</ul></details></li>
+<li class="nav-chapter"><a class="chapter-link" href="../uprazhneniya/uprazhneniya.html">Упражнения</a></li>
+<li class="nav-chapter"><a class="chapter-link" href="../literatura/literatura.html">Литература</a></li>
+</ul>
+<div class="nav-title">Дополнительно</div><ul class="nav-extra">
+<li><a class="test-link" href="../test/test.html">Тест</a></li></ul></nav>
+</div>
+<footer class="site-footer">
+<p>Электронный учебник · «Современные информационные технологии»</p>
+</footer>
+<script src="../js/site.js"></script></body>
+</html>

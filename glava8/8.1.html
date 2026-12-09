@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>8.1. Кодирование графической информации — Современные информационные технологии</title>
+<link href="../css/style.css" rel="stylesheet"/>
+<meta content="light dark" name="color-scheme"/><script src="../js/theme.js"></script><noscript><style>.sidebar{display:block !important}.menu-btn{display:none !important}</style></noscript></head>
+<body><a class="skip-link" href="#main">Перейти к содержанию</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="../index.html">
+<span class="emblem-card"><img alt="Герб УГГУ" class="emblem" src="../images/emblem.jpg"/></span>
+<span class="brand-text">Уральский государственный горный университет</span>
+</a>
+<div class="header-actions">
+<button aria-pressed="false" class="theme-btn" id="theme-toggle" title="Переключить светлую и тёмную тему" type="button"><span class="theme-label">Тёмная тема</span></button>
+<button aria-controls="toc" aria-expanded="false" class="menu-btn" id="menu-toggle" type="button">Оглавление</button>
+</div>
+</div>
+</header>
+<div class="page-layout">
+<main class="content" id="main" tabindex="-1">
+<div aria-label="Переход между разделами" class="pagenav-top"><a class="pn pn-prev" href="../glava7/7.3.html"><span aria-hidden="true">←</span> Назад: 7.3</a><a class="pn pn-home" href="../index.html">На главную</a><a class="pn pn-next" href="8.2.html">Далее: 8.2 <span class="pn-title">Основные возможности Adobe Photoshop и элементы его интерфейса</span> <span aria-hidden="true">→</span></a></div><h1 class="page-title">8.1. Кодирование графической информации</h1>
+<p class="chapter-breadcrumb">Глава 8. Технология обработки растровой графической информации</p>
+<div class="doc-content"><blockquote>
+<p>Современный компьютер является прекрасным средством для работы с графическими изображениями. Области применения компьютерной графики весьма разнообразны: деловая, научная, конструкторская, художественная, рекламная графика и др.</p>
+<p>В настоящее время для создания и хранения графических объектов в компьютере используются два принципа представления изображений – <strong>растровое</strong> и <strong>векторное</strong>.</p>
+<p>Понятие <strong>растр</strong> означает разложение изображения на отдельные точки с помощью специальной сетки. Метод создания изображения из отдельных точек появился задолго до изобретения компьютеров. Например, мозаика или вышивание основываются на использовании отдельных небольших элементов, из которых создается рисунок.</p>
+<p><strong>Растровое изображение</strong> – это совокупность отдельных точек (пикселей), каждая из которых имеет свой цвет (рис. 8.1).</p>
+</blockquote><p>Приемы рисования при создании растровых изображений очень похожи на работу художника, рисующего кистью или карандашом. Растровая графика используется для создания оригинальных живописно-графических произведений, обработки фотографий, видеоизображений и др.</p><p>Графическими редакторами для обработки растровых изображений являются: Adobe Photoshop, Adobe (Macromedia) Fireworks, Gimp, Paint и др.</p><blockquote>
+<p><img alt="Рис. 8.1" class="doc-img" loading="lazy" src="../images/image690.jpg"/><img alt="Рис. 8.2" class="doc-img" loading="lazy" src="../images/image691.png"/></p>
+</blockquote><p>Рис. 8.1. Рис. 8.2.</p><blockquote>
+<p>Технология построения векторных изображений отличается от растровых изображений. В векторном графическом изображении каждый нарисованный элемент называется объектом: линия, овал, прямоугольник. Каждый такой объект имеет вполне определенный перечень значений свойств, которые описывают этот объект. Разберем это на примерах.</p>
+<p>Информация о нарисованной в векторном изображении линии может храниться в следующем виде:</p>
+</blockquote><ul>
+<li><p>начало линии и конец линии – точки на координатной плоскости;</p></li>
+<li><p>значения, определяющие цвет, ширину и тип линии (сплошная, пунктирная и др.).</p></li>
+</ul><blockquote>
+<p>Таким образом, для описания линии необходимо иметь пять значений, т.е. определить пять свойств этого объекта. На первый взгляд такой подход является весьма громоздким. Однако этих значений свойств достаточно для описания линии любого размера, цвета и толщины.</p>
+<p>В отличие от линии окружность имеет свой набор основных значений свойств:</p>
+</blockquote><ul>
+<li><p>координаты центра окружности, радиус окружности;</p></li>
+<li><p>значения ширины контурной линии, цвета контура, типа линии контура окружности;</p></li>
+<li><p>цвет заливки внутренней области, ограниченной окружностью.</p></li>
+</ul><blockquote>
+<p>Таким образом, <strong>векторное изображение</strong> – это совокупность математических значений свойств объектов изображения (рис. 8.2).</p>
+<p>Векторная графика является основным инструментом дизайнера, применяется для создания расчетных чертежей, сложных графических композиций, издательских макетов и т.д.</p>
+<p>Графическими редакторами для обработки векторных изображений являются: Corel Draw, Adobe Illustrator, Macromedia Flash, Xara Xtreme, Inkscape и др.</p>
+<p>Пользователю при выборе графического редактора для работы необходимо знать преимущества и недостатки растровой и векторной графики, которые мы приведем в следующей таблице:</p>
+</blockquote><div class="table-wrap"><table class="doc-table">
+<colgroup>
+<col style="width: 51%"/>
+<col style="width: 48%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Растровая графика</strong></th>
+<th><strong>Векторная графика</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Для сохранения растрового изображения необходим большой объем памяти (размер памяти зависит от размера изображения). При увеличении изображения в 2 раза, размер файла может увеличиться в 4 раза.</td>
+<td>1. Для сохранения векторного изображения требуется небольшой объем памяти, и он не зависит от размера рисунка.</td>
+</tr>
+<tr class="even">
+<td><p>2. Растровое изображение плохо поддается трансформации, что приводит к искажению изображения.</p>
+<p><img alt="Иллюстрация к разделу 8.1" class="doc-img" loading="lazy" src="../images/image692.jpg"/><img alt="Иллюстрация к разделу 8.1" class="doc-img" loading="lazy" src="../images/image693.jpg"/></p></td>
+<td>2. Векторное изображение легко поддается трансформации, качество изображения не изменяется.</td>
+</tr>
+<tr class="odd">
+<td>5. Растровое изображение быстро выводится на экран монитора компьютера и на принтер.</td>
+<td>5. Векторное изображение долго выводится на экран монитора компьютера и на принтер, так как для вывода оно преобразуется в растровое изображение.</td>
+</tr>
+</tbody>
+</table></div><blockquote>
+<p>Различие в представлении растровых и векторных изображений существует лишь для графических файлов. Графические редакторы, работающие с растровыми или векторными изображениями, решают следующие основные типовые задачи:</p>
+</blockquote><ul>
+<li><p>создание графических изображений;</p></li>
+<li><p>редактирование графических изображений;</p></li>
+<li><p>сохранение графических изображений в файле на диске;</p></li>
+<li><p>загрузка графического изображения из файла на диске на экран монитора;</p></li>
+<li><p>вывод графического изображения на принтер.</p></li>
+</ul><blockquote>
+<p>Вам уже известно, что компьютер может обрабатывать информацию только в числовой форме, которая представлена в виде двоичного кода. Каждому символу текстовой информации ставится в соответствие двоичный код. Рассмотрим, каким образом кодируется графическая информация.</p>
+<p>При выводе на экран монитора изображения растрового или векторного типов в видеопамяти компьютера <em>формируется информация растрового типа.</em> Эта информация состоит из двоичных кодов каждого пикселя. Код пикселя – это информация о его цвете.</p>
+</blockquote><p>Если на черно-белое изображение наложить сетку и каждой ячейке черного цвета поставить в соответствие 1, а белого цвета – 0, то можно создать матрицу изображения из нулей и единиц. Для растрового изображения буквы <strong>И</strong> матрица изображения представлена на рис. 5.43.</p><p><img alt="Рис. 5.43" class="doc-img" loading="lazy" src="../images/fig_8_1_bitmap_primer.jpg"/></p><blockquote>
+<p>Рис. 5.43</p>
+<p>Для черно-белого изображения информационный объем пикселя равен одному биту. Чем больше цветов в изображении, тем больше битов понадобиться для кодирования одной точки.</p>
+</blockquote><div class="table-wrap"><table class="doc-table">
+<colgroup>
+<col style="width: 42%"/>
+<col style="width: 57%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Количество цветов</strong></th>
+<th><blockquote>
+<p><strong>Количество бит для кодирования</strong></p>
+</blockquote>
+<p><strong>цвета</strong></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2<sup>2</sup> = 4 цвета</td>
+<td>2 бита</td>
+</tr>
+<tr class="even">
+<td>2<sup>3</sup> = 8 цветов</td>
+<td>3 бита</td>
+</tr>
+<tr class="odd">
+<td>2<sup>4</sup> = 16 цветов</td>
+<td>4 бита</td>
+</tr>
+<tr class="even">
+<td>2<sup>8</sup> = 256 цветов</td>
+<td>8 бит (1 байт)</td>
+</tr>
+<tr class="odd">
+<td>2<sup>16</sup> = 65 536 цветов</td>
+<td>16 бит (2 байта)</td>
+</tr>
+<tr class="even">
+<td>2<sup>24</sup> = 16 777 216 цветов</td>
+<td>24 бита (3 байта)</td>
+</tr>
+<tr class="odd">
+<td>2<sup>32</sup> = 4 294 967 296 цветов</td>
+<td>32 бита (4 байта)</td>
+</tr>
+</tbody>
+</table></div><blockquote>
+<p>На экране монитора цвет пикселя изображения формируется смешением трех цветовых лучей: красного (red – англ.), зеленого (green – англ.) и синего (blue – англ.), поэтому при кодировании цветных изображений используется специальная цветовая модель RGB. В цветовой модели RGB на каждый пиксель отводится 24 бита, по 8 бит на каждый из трех основных цветов, что дает возможность закодировать 16,7 млн оттенков. Кроме цветовой модели RGB, существуют и другие цветовые модели, например HSB – H (оттенок – англ. hue), S (насыщенность – англ. saturation), B (яркость – англ. brightness) и др.</p>
+<p>Например, для кодирования шестнадцатицветной палитры изображений используется следующая кодировка для цвета:</p>
+</blockquote><div class="table-wrap"><table class="doc-table">
+<colgroup>
+<col style="width: 35%"/>
+<col style="width: 10%"/>
+<col style="width: 13%"/>
+<col style="width: 11%"/>
+<col style="width: 28%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><blockquote>
+<p>Бит яркости цвета</p>
+</blockquote></th>
+<th><blockquote>
+<p>Red</p>
+</blockquote></th>
+<th><blockquote>
+<p>Green</p>
+</blockquote></th>
+<th><blockquote>
+<p>Blue</p>
+</blockquote></th>
+<th><blockquote>
+<p>Цвет</p>
+</blockquote></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><strong>черный</strong></td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><strong>синий</strong></td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><strong>зеленый</strong></td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><strong>голубой</strong></td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><strong>красный</strong></td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><strong>розовый</strong></td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><strong>коричневый</strong></td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><strong>серый</strong></td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><strong>темно-серый</strong></td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><strong>ярко-синий</strong></td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><strong>ярко-зеленый</strong></td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><strong>ярко-голубой</strong></td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><strong>ярко-красный</strong></td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><strong>ярко-розовый</strong></td>
+</tr>
+<tr class="odd">
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>0</p>
+</blockquote></td>
+<td><strong>ярко-желтый</strong></td>
+</tr>
+<tr class="even">
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><blockquote>
+<p>1</p>
+</blockquote></td>
+<td><strong>белый</strong></td>
+</tr>
+</tbody>
+</table></div><blockquote>
+<p>Качество двоичного кодирования изображения определяется разрешающей способностью экрана монитора и глубиной цвета.</p>
+</blockquote><h2 class="inner-heading" id="вопросы-48">Вопросы </h2><ol type="1">
+<li><p>Назовите области применения компьютерной графики.</p></li>
+<li><p>Какие два принципа представления графических изображений используются в компьютерной графике?</p></li>
+<li><p>Из чего состоит растровое изображение?</p></li>
+<li><p>Что представляет собой векторное изображение?</p></li>
+<li><p>Чем отличается растровое изображение от векторного?</p></li>
+<li><p>Перечислите преимущества и недостатки растровой и векторной графики.</p></li>
+<li><p>Назовите графические редакторы для работы с растровой и векторной графикой.</p></li>
+<li><p>Графические изображения какого типа выводятся на экран монитора?</p></li>
+<li><p>От чего зависит качество двоичного кодирования изображения на экране монитора?</p></li>
+</ol></div>
+
+<div aria-label="Переход между разделами (внизу страницы)" class="pagenav-bottom"><a class="pn pn-prev" href="../glava7/7.3.html"><span aria-hidden="true">←</span> Назад: 7.3</a><a class="pn pn-home" href="../index.html">На главную</a><a class="pn pn-next" href="8.2.html">Далее: 8.2 <span class="pn-title">Основные возможности Adobe Photoshop и элементы его интерфейса</span> <span aria-hidden="true">→</span></a></div></main>
+<nav aria-label="Оглавление учебника" class="sidebar" id="toc">
+<a class="nav-home" href="../index.html">Главная</a>
+<div class="nav-title">Оглавление</div>
+<ul class="nav-chapters">
+<li class="nav-chapter"><details data-ch="1"><summary>Глава 1. Информационные технологии в современном обществе</summary><ul class="nav-subs">
+<li><a href="../glava1/1.1.html">1.1. Информационное общество. Информатизация</a></li>
+<li><a href="../glava1/1.2.html">1.2. Информационная культура человека</a></li>
+<li><a href="../glava1/1.3.html">1.3. Информация. Виды и свойства информации</a></li>
+<li><a href="../glava1/1.4.html">1.4. Представление информации</a></li>
+<li><a href="../glava1/1.5.html">1.5. Меры информации</a></li>
+<li><a href="../glava1/1.6.html">1.6. Информационные модели</a></li>
+<li><a href="../glava1/1.7.html">1.7. Системы и информационные системы</a></li>
+<li><a href="../glava1/1.8.html">1.8. Технологии и информационные технологии</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="2"><summary>Глава 2. Техническое обеспечение компьютера</summary><ul class="nav-subs">
+<li><a href="../glava2/2.1.html">2.1. Состав персонального компьютера</a></li>
+<li><a href="../glava2/2.2.html">2.2. Аппаратное обеспечение современного компьютера</a></li>
+<li><a href="../glava2/2.3.html">2.3. Внешние устройства компьютера</a></li>
+<li><a href="../glava2/2.4.html">2.4. Выбор аппаратного обеспечения компьютера</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="3"><summary>Глава 3. Системное программное обеспечение компьютера</summary><ul class="nav-subs">
+<li><a href="../glava3/3.1.html">3.1. Программное обеспечение компьютера и его классификация</a></li>
+<li><a href="../glava3/3.2.html">3.2. Назначение и возможности операционных систем</a></li>
+<li><a href="../glava3/3.3.html">3.3. Основные объекты ОС Windows</a></li>
+<li><a href="../glava3/3.4.html">3.4. Файловая система</a></li>
+<li><a href="../glava3/3.5.html">3.5. Панель Управления</a></li>
+<li><a href="../glava3/3.6.html">3.6. Работа с приложениями</a></li>
+<li><a href="../glava3/3.7.html">3.7. Архивация данных</a></li>
+<li><a href="../glava3/3.8.html">3.8. Защита информации и программного обеспечения</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="4"><summary>Глава 4. Коммуникационные технологии</summary><ul class="nav-subs">
+<li><a href="../glava4/4.1.html">4.1. Структура компьютерных сетей</a></li>
+<li><a href="../glava4/4.2.html">4.2. Глобальная компьютерная сеть Интернет</a></li>
+<li><a href="../glava4/4.3.html">4.3. Всемирная информационная паутина (World Wide Web)</a></li>
+<li><a href="../glava4/4.4.html">4.4. Работа с браузерами</a></li>
+<li><a href="../glava4/4.5.html">4.5. Поиск информации в Интернет</a></li>
+<li><a href="../glava4/4.6.html">4.6. Оценка результатов поиска в сети</a></li>
+<li><a href="../glava4/4.7.html">4.7. Способы сохранения информации из сети Интернет</a></li>
+<li><a href="../glava4/4.8.html">4.8. Обмен информацией в Интернет</a></li>
+<li><a href="../glava4/4.9.html">4.9. Средства обмена информацией в режиме реального времени</a></li>
+<li><a href="../glava4/4.10.html">4.10. Группы новостей в сети Интернет</a></li>
+<li><a href="../glava4/4.11.html">4.11. Телекоммуникации в образовании и культуре</a></li>
+<li><a href="../glava4/4.12.html">4.12. Коммерческая и рекламная деятельность в сети Интернет</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="5"><summary>Глава 5. Технология обработки текстовой информации</summary><ul class="nav-subs">
+<li><a href="../glava5/5.1.html">5.1. Текстовая информация и компьютер</a></li>
+<li><a href="../glava5/5.2.html">5.2. Обработка текстовой информации</a></li>
+<li><a href="../glava5/5.3.html">5.3. Редактирование текстового документа</a></li>
+<li><a href="../glava5/5.4.html">5.4. Форматирование текстового документа</a></li>
+<li><a href="../glava5/5.5.html">5.5. Подготовка документа к печати</a></li>
+<li><a href="../glava5/5.6.html">5.6. Создание и оформление таблиц</a></li>
+<li><a href="../glava5/5.7.html">5.7. Вставка объектов в текстовый документ</a></li>
+<li><a href="../glava5/5.8.html">5.8. Работа со стилями</a></li>
+<li><a href="../glava5/5.9.html">5.9. Создание оглавления</a></li>
+<li><a href="../glava5/5.10.html">5.10. Ссылки</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="6"><summary>Глава 6. Технология работы с электронными таблицами</summary><ul class="nav-subs">
+<li><a href="../glava6/6.1.html">6.1. Электронные таблицы</a></li>
+<li><a href="../glava6/6.2.html">6.2. Создание электронной таблицы</a></li>
+<li><a href="../glava6/6.3.html">6.3. Редактирование электронной таблицы</a></li>
+<li><a href="../glava6/6.4.html">6.4. Сохранение, загрузка и вывод на печать электронной таблицы</a></li>
+<li><a href="../glava6/6.5.html">6.5. Форматирование электронной таблицы</a></li>
+<li><a href="../glava6/6.6.html">6.6. Обработка данных и расчеты в таблице</a></li>
+<li><a href="../glava6/6.7.html">6.7. Использование встроенных функций</a></li>
+<li><a href="../glava6/6.8.html">6.8. Построение диаграмм</a></li>
+<li><a href="../glava6/6.9.html">6.9. Списки и работа с ними</a></li>
+<li><a href="../glava6/6.10.html">6.10. Слияние документов</a></li>
+<li><a href="../glava6/6.11.html">6.11. Обмен информацией между приложениями</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="7"><summary>Глава 7. Мультимедийные компьютерные презентации</summary><ul class="nav-subs">
+<li><a href="../glava7/7.1.html">7.1. Мультимедиа. Состав мультимедиа</a></li>
+<li><a href="../glava7/7.2.html">7.2. Аппаратные средства и программное обеспечение мультимедиа</a></li>
+<li><a href="../glava7/7.3.html">7.3. Создание мультимедийной презентации</a></li>
+</ul></details></li>
+<li class="nav-chapter"><details data-ch="8" open=""><summary>Глава 8. Технология обработки растровой графической информации</summary><ul class="nav-subs">
+<li><a aria-current="page" class="active" href="../glava8/8.1.html">8.1. Кодирование графической информации</a></li>
+<li><a href="../glava8/8.2.html">8.2. Основные возможности Adobe Photoshop и элементы его интерфейса</a></li>
+<li><a href="../glava8/8.3.html">8.3. Рисование в графическом редакторе Photoshop</a></li>
+<li><a href="../glava8/8.4.html">8.4. Операции с фрагментами изображений</a></li>
+<li><a href="../glava8/8.5.html">8.5. Инструменты редактирования изображений</a></li>
+<li><a href="../glava8/8.6.html">8.6. Оптимизация изображений</a></li>
+</ul></details></li>
+<li class="nav-chapter"><a class="chapter-link" href="../uprazhneniya/uprazhneniya.html">Упражнения</a></li>
+<li class="nav-chapter"><a class="chapter-link" href="../literatura/literatura.html">Литература</a></li>
+</ul>
+<div class="nav-title">Дополнительно</div><ul class="nav-extra">
+<li><a class="test-link" href="../test/test.html">Тест</a></li></ul></nav>
+</div>
+<footer class="site-footer">
+<p>Электронный учебник · «Современные информационные технологии»</p>
+</footer>
+<script src="../js/site.js"></script></body>
+</html>
