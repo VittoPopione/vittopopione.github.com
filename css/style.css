@@ -702,7 +702,7 @@ main:focus{ outline:none; }
   .subnav-home{ flex:1 1 100%; }
 }
 @media (max-width: 640px){
-  .pn{ padding:6px 9px; font-size:.85rem; }
+  .pn{ padding:6px 9px; font-size:.85rem; white-space:normal; line-height:1.15; text-align:center; justify-content:center; }
   .pagenav-top, .pagenav-bottom{ gap:6px; }
   .pn-title{ display:none; }                 /* на телефоне: «Далее: 4.10», без длинного названия */
   .brand-text{ font-size:.82rem; }
@@ -726,3 +726,99 @@ main:focus{ outline:none; }
   a{ color:#000; text-decoration:none; }
   .doc-img{ break-inside:avoid; filter:none; }
 }
+
+/* =========================================================
+   Глоссарий
+   ========================================================= */
+
+/* Термин в тексте: точечное подчёркивание */
+.gl-term{
+  border-bottom:2px dotted var(--yellow-text);
+  cursor:help;
+  border-radius:2px;
+}
+.gl-term:hover{ background:var(--note-bg); }
+.gl-term:focus-visible{ outline:3px solid var(--blue); outline-offset:2px; }
+
+/* Карточка с определением */
+.gl-pop{
+  position:absolute;
+  z-index:50;
+  box-sizing:border-box;
+  padding:14px 16px 12px;
+  background:var(--paper);
+  color:var(--ink);
+  border:2px solid var(--heading);
+  border-radius:10px;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+  font-family:var(--sans);
+  font-size:.95rem;
+  line-height:1.45;
+}
+.gl-pop[hidden]{ display:none; }
+.gl-pop-term{ font-weight:700; color:var(--heading); padding-right:28px; margin-bottom:6px; }
+.gl-pop-def{ margin:0 0 8px; text-indent:0; }
+.gl-pop-more{ font-weight:600; }
+.gl-pop-close{
+  position:absolute; top:6px; right:6px;
+  width:32px; height:32px;
+  font-size:1.4rem; line-height:1;
+  background:transparent; color:var(--heading);
+  border:1px solid var(--line); border-radius:6px; cursor:pointer;
+}
+.gl-pop-close:hover{ background:var(--hover-soft); }
+
+/* Страница «Глоссарий» */
+.gl-page{ font-family:var(--sans); }
+.gl-bar{ display:flex; flex-direction:column; gap:12px; margin-bottom:14px; }
+.gl-search{
+  width:100%; box-sizing:border-box;
+  min-height:44px; padding:8px 12px;
+  font:inherit; font-size:1rem;
+  color:var(--ink); background:var(--paper);
+  border:2px solid var(--heading); border-radius:8px;
+}
+.gl-chips{ display:flex; flex-wrap:wrap; gap:6px; }
+.gl-chip{
+  min-height:36px; padding:4px 12px;
+  font:inherit; font-size:.9rem;
+  color:var(--heading); background:var(--paper);
+  border:1px solid var(--heading); border-radius:18px; cursor:pointer;
+}
+.gl-chip:hover{ background:var(--hover-soft); }
+.gl-chip[aria-pressed="true"]{ background:var(--btn-bg); color:var(--btn-fg); }
+.gl-switch{ font-size:.9rem; color:var(--ink); cursor:pointer; }
+.gl-switch input{ width:18px; height:18px; vertical-align:-3px; margin-right:4px; }
+
+.gl-letters{ display:flex; flex-wrap:wrap; gap:4px; margin-bottom:10px; }
+.gl-jump{
+  min-width:32px; padding:4px 6px; text-align:center;
+  border:1px solid var(--line); border-radius:6px; font-size:.9rem;
+}
+.gl-jump:hover{ background:var(--hover-link); }
+.gl-count{ margin:6px 0 10px; color:var(--gray); font-size:.9rem; text-indent:0; }
+.gl-empty{ padding:14px; background:var(--note-bg); border-radius:8px; text-indent:0; }
+
+.gl-letter{
+  margin:22px 0 8px; padding-bottom:4px;
+  font-size:1.3rem; color:var(--heading);
+  border-bottom:3px solid var(--yellow);
+  scroll-margin-top:12px;
+}
+.gl-row{
+  padding:10px 12px; margin-bottom:8px;
+  border:1px solid var(--line); border-left:4px solid var(--yellow);
+  border-radius:6px; background:var(--paper);
+  scroll-margin-top:12px;
+}
+.gl-row.hit{ background:var(--note-bg); outline:2px solid var(--yellow-text); }
+.gl-name{ margin:0 0 4px; font-size:1.05rem; color:var(--heading); }
+.gl-row .gl-def{ margin:0 0 4px; text-indent:0; }
+.gl-src{ margin:0; font-size:.85rem; text-indent:0; }
+
+@media (min-width:900px){
+  .gl-bar{ flex-direction:row; flex-wrap:wrap; align-items:center; }
+  .gl-search{ flex:1 1 100%; }
+}
+@media print{ .gl-pop{ display:none !important; } .gl-term{ border-bottom:none; } .gl-bar,.gl-letters{ display:none; } }
+@media (prefers-reduced-motion:no-preference){ .gl-row{ transition:background .3s; } }
