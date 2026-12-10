@@ -147,7 +147,8 @@ a:hover{ color:var(--blue-hover); text-decoration:underline; }
   color:var(--header-fg);
 }
 .header-actions{ display:flex; gap:10px; flex:none; }
-.theme-btn, .menu-btn{
+.theme-btn, .menu-btn, .guide-btn{
+  display:inline-flex; align-items:center; gap:7px;
   font-family:var(--sans);
   font-weight:700;
   font-size:.9rem;
@@ -159,8 +160,30 @@ a:hover{ color:var(--blue-hover); text-decoration:underline; }
   min-height:40px;
   cursor:pointer;
 }
-.theme-btn:hover, .menu-btn:hover{ background:var(--header-fg); color:var(--header-bg); }
+.theme-btn:hover, .menu-btn:hover, .guide-btn:hover{ background:var(--header-fg); color:var(--header-bg); }
 .menu-btn{ display:none; }          /* показывается только на телефоне */
+.btn-icon{ width:1.2em; height:1.2em; flex:none; }
+/* луна показана в светлой теме (кнопка предлагает перейти на тёмную), солнце — в тёмной */
+.theme-btn .icon-sun{ display:none; }
+:root[data-theme="dark"] .theme-btn .icon-moon{ display:none; }
+:root[data-theme="dark"] .theme-btn .icon-sun{ display:inline-block; }
+
+/* ---------------- видеообзор сайта (окно) ---------------- */
+dialog.guide-dlg{
+  border:3px solid var(--yellow); border-radius:14px; padding:0;
+  width:min(860px, 94vw); background:var(--paper); color:var(--ink);
+}
+dialog.guide-dlg::backdrop{ background:var(--backdrop, rgba(0,0,0,.6)); }
+.guide-head{ display:flex; align-items:center; justify-content:space-between; gap:12px;
+  padding:12px 16px; border-bottom:2px solid var(--line); font-family:var(--sans); }
+.guide-head h2{ margin:0; font-size:1.05rem; color:var(--heading); }
+.guide-close{ font:inherit; font-weight:700; cursor:pointer; border:2px solid var(--heading);
+  background:transparent; color:var(--heading); border-radius:8px; padding:6px 12px; min-height:40px; }
+.guide-close:hover{ background:var(--btn-bg); color:var(--btn-fg); border-color:var(--btn-bg); }
+.guide-body{ padding:14px 16px 18px; }
+.guide-body video{ display:block; width:100%; max-height:70vh; background:#000; border-radius:8px; }
+.guide-missing{ font-family:var(--sans); background:var(--note-bg); border-left:5px solid var(--yellow);
+  padding:14px 16px; border-radius:6px; margin:0; }
 
 /* ---------------- layout: content 75% / nav 25% (nav on the right) --- */
 .page-layout{
@@ -687,12 +710,15 @@ main:focus{ outline:none; }
   .header-inner{ flex-wrap:wrap; }
   .brand{ flex:1 1 100%; }
   .header-actions{ flex:1 1 100%; }
-  .theme-btn, .menu-btn{ flex:1 1 0; min-height:44px; }
+  .theme-btn, .menu-btn, .guide-btn{ flex:1 1 0; min-height:44px; justify-content:center; padding:6px 8px; }
+  .guide-label{ white-space:nowrap; }
+  .theme-btn, .menu-btn, .guide-btn{ font-size:.8rem; gap:5px; }
   .fig-row{ flex-direction:column; align-items:center; }
 }
 
 /* ---------------- печать ---------------- */
 @media print{
+  .guide-btn{ display:none !important; }
   .site-header, .sidebar, .subnav, .pagenav-top, .pagenav-bottom, .site-footer, .skip-link{ display:none !important; }
   body{ background:#fff; }
   .page-layout{ display:block; }

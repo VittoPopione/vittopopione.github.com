@@ -2,6 +2,7 @@
    Делает три вещи:
    1) переключатель светлой/тёмной темы;
    2) кнопка «Оглавление» на телефоне;
+   2а) кнопка «Обзор сайта» — окно с видео из папки Obzor;
    3) запоминает прокрутку оглавления и раскрытые главы между страницами. */
 (function () {
   'use strict';
@@ -38,6 +39,51 @@
     });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && document.body.classList.contains('menu-open')) setMenu(false);
+    });
+  }
+
+  /* ---------- 2а. Видеообзор сайта ----------
+     Кнопка «Обзор сайта» открывает окно с видео. Файл ищется по адресу из
+     атрибута data-video (Obzor/Video.mp4); если mp4 нет, пробуем Video.webm.
+     Если видео пока не положено в папку — показываем понятное сообщение. */
+  var guideBtn = document.getElementById('guide-toggle');
+  if (guideBtn) {
+    var guideDlg = null, guideVideo = null, guideBody = null;
+    var buildGuide = function () {
+      guideDlg = document.createElement('dialog');
+      guideDlg.className = 'guide-dlg';
+      guideDlg.setAttribute('aria-labelledby', 'guide-title');
+      guideDlg.innerHTML =
+        '<div class="guide-head"><h2 id="guide-title">Обзор сайта (около 30 секунд)</h2>' +
+        '<button type="button" class="guide-close">Закрыть</button></div>' +
+        '<div class="guide-body"></div>';
+      document.body.appendChild(guideDlg);
+      guideBody = guideDlg.querySelector('.guide-body');
+      guideDlg.querySelector('.guide-close').addEventListener('click', function () { guideDlg.close(); });
+      guideDlg.addEventListener('click', function (e) { if (e.target === guideDlg) guideDlg.close(); });
+      guideDlg.addEventListener('close', function () { if (guideVideo) guideVideo.pause(); guideBtn.focus(); });
+    };
+    var showMissing = function () {
+      guideBody.innerHTML = '<p class="guide-missing">Видеообзор пока не добавлен. ' +
+        'Положите файл <b>Video.mp4</b> в папку <b>Obzor</b> рядом с index.html.</p>';
+    };
+    guideBtn.addEventListener('click', function () {
+      if (!guideDlg) buildGuide();
+      var mp4 = guideBtn.getAttribute('data-video');
+      var webm = mp4.replace(/\.mp4$/, '.webm');
+      guideBody.innerHTML = '';
+      guideVideo = document.createElement('video');
+      guideVideo.controls = true;
+      guideVideo.setAttribute('playsinline', '');
+      guideVideo.preload = 'metadata';
+      var triedWebm = false;
+      guideVideo.addEventListener('error', function () {
+        if (!triedWebm) { triedWebm = true; guideVideo.src = webm; }
+        else showMissing();
+      });
+      guideVideo.src = mp4;
+      guideBody.appendChild(guideVideo);
+      guideDlg.showModal();
     });
   }
 
